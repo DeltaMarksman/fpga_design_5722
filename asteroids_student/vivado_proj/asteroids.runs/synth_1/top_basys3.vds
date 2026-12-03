@@ -2,12 +2,12 @@
 # Vivado v2017.4 (64-bit)
 # SW Build 2086221 on Fri Dec 15 20:55:39 MST 2017
 # IP Build 2085800 on Fri Dec 15 22:25:07 MST 2017
-# Start of session at: Thu Nov 19 02:36:59 2026
-# Process ID: 50836
-# Current directory: C:/Users/sudan/Downloads/final_project/kit/asteroids_student/vivado_proj/asteroids.runs/synth_1
+# Start of session at: Thu Nov 19 12:02:33 2026
+# Process ID: 18352
+# Current directory: C:/Users/da949990/fpga_design_5722/asteroids_student/vivado_proj/asteroids.runs/synth_1
 # Command line: vivado.exe -log top_basys3.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source top_basys3.tcl
-# Log file: C:/Users/sudan/Downloads/final_project/kit/asteroids_student/vivado_proj/asteroids.runs/synth_1/top_basys3.vds
-# Journal file: C:/Users/sudan/Downloads/final_project/kit/asteroids_student/vivado_proj/asteroids.runs/synth_1\vivado.jou
+# Log file: C:/Users/da949990/fpga_design_5722/asteroids_student/vivado_proj/asteroids.runs/synth_1/top_basys3.vds
+# Journal file: C:/Users/da949990/fpga_design_5722/asteroids_student/vivado_proj/asteroids.runs/synth_1\vivado.jou
 #-----------------------------------------------------------
 source top_basys3.tcl -notrace
 Command: synth_design -top top_basys3 -part xc7a35tcpg236-1
@@ -15,29 +15,29 @@ Starting synth_design
 Attempting to get a license for feature 'Synthesis' and/or device 'xc7a35t'
 INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a35t'
 INFO: Launching helper process for spawning children vivado processes
-INFO: Helper process launched with PID 59056 
+INFO: Helper process launched with PID 22040 
 ---------------------------------------------------------------------------------
-Starting RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 409.078 ; gain = 103.926
+Starting RTL Elaboration : Time (s): cpu = 00:00:02 ; elapsed = 00:00:03 . Memory (MB): peak = 358.434 ; gain = 101.578
 ---------------------------------------------------------------------------------
-INFO: [Synth 8-638] synthesizing module 'top_basys3' [C:/Users/sudan/Downloads/final_project/kit/asteroids_student/HDL_Incomplete/top_basys3.v:29]
+INFO: [Synth 8-638] synthesizing module 'top_basys3' [C:/Users/da949990/fpga_design_5722/asteroids_student/HDL_Incomplete/top_basys3.v:29]
 	Parameter MEM_FILE bound to: games.mem - type: string 
 	Parameter DEBOUNCE_BITS bound to: 20 - type: integer 
 	Parameter PS2_FILTER_BITS bound to: 7 - type: integer 
 	Parameter PS2_TIMEOUT_BITS bound to: 18 - type: integer 
-INFO: [Synth 8-638] synthesizing module 'button_debounce' [C:/Users/sudan/Downloads/final_project/kit/asteroids_student/HDL_Incomplete/buttons.v:15]
+INFO: [Synth 8-638] synthesizing module 'button_debounce' [C:/Users/da949990/fpga_design_5722/asteroids_student/HDL_Incomplete/buttons.v:15]
 	Parameter CNT_BITS bound to: 20 - type: integer 
-INFO: [Synth 8-256] done synthesizing module 'button_debounce' (1#1) [C:/Users/sudan/Downloads/final_project/kit/asteroids_student/HDL_Incomplete/buttons.v:15]
-INFO: [Synth 8-638] synthesizing module 'game_select' [C:/Users/sudan/Downloads/final_project/kit/asteroids_student/HDL_Incomplete/buttons.v:67]
-INFO: [Synth 8-256] done synthesizing module 'game_select' (2#1) [C:/Users/sudan/Downloads/final_project/kit/asteroids_student/HDL_Incomplete/buttons.v:67]
-INFO: [Synth 8-638] synthesizing module 'ps2_rx' [C:/Users/sudan/Downloads/final_project/kit/asteroids_student/HDL_Incomplete/ps2_rx.v:21]
+INFO: [Synth 8-256] done synthesizing module 'button_debounce' (1#1) [C:/Users/da949990/fpga_design_5722/asteroids_student/HDL_Incomplete/buttons.v:15]
+INFO: [Synth 8-638] synthesizing module 'game_select' [C:/Users/da949990/fpga_design_5722/asteroids_student/HDL_Incomplete/buttons.v:67]
+INFO: [Synth 8-256] done synthesizing module 'game_select' (2#1) [C:/Users/da949990/fpga_design_5722/asteroids_student/HDL_Incomplete/buttons.v:67]
+INFO: [Synth 8-638] synthesizing module 'ps2_rx' [C:/Users/da949990/fpga_design_5722/asteroids_student/HDL_Incomplete/ps2_rx.v:21]
 	Parameter FILTER_BITS bound to: 7 - type: integer 
 	Parameter TIMEOUT_BITS bound to: 18 - type: integer 
-INFO: [Synth 8-256] done synthesizing module 'ps2_rx' (3#1) [C:/Users/sudan/Downloads/final_project/kit/asteroids_student/HDL_Incomplete/ps2_rx.v:21]
-INFO: [Synth 8-638] synthesizing module 'kbd_state' [C:/Users/sudan/Downloads/final_project/kit/asteroids_student/HDL_Incomplete/kbd_state.v:32]
-INFO: [Synth 8-256] done synthesizing module 'kbd_state' (4#1) [C:/Users/sudan/Downloads/final_project/kit/asteroids_student/HDL_Incomplete/kbd_state.v:32]
-INFO: [Synth 8-638] synthesizing module 'game_core' [C:/Users/sudan/Downloads/final_project/kit/asteroids_student/HDL_Incomplete/game_core.v:6]
+INFO: [Synth 8-256] done synthesizing module 'ps2_rx' (3#1) [C:/Users/da949990/fpga_design_5722/asteroids_student/HDL_Incomplete/ps2_rx.v:21]
+INFO: [Synth 8-638] synthesizing module 'kbd_state' [C:/Users/da949990/fpga_design_5722/asteroids_student/HDL_Incomplete/kbd_state.v:32]
+INFO: [Synth 8-256] done synthesizing module 'kbd_state' (4#1) [C:/Users/da949990/fpga_design_5722/asteroids_student/HDL_Incomplete/kbd_state.v:32]
+INFO: [Synth 8-638] synthesizing module 'game_core' [C:/Users/da949990/fpga_design_5722/asteroids_student/HDL_Incomplete/game_core.v:6]
 	Parameter MEM_FILE bound to: games.mem - type: string 
-INFO: [Synth 8-638] synthesizing module 'vga_timing' [C:/Users/sudan/Downloads/final_project/kit/asteroids_student/HDL_Incomplete/vga_timing.v:25]
+INFO: [Synth 8-638] synthesizing module 'vga_timing' [C:/Users/da949990/fpga_design_5722/asteroids_student/HDL_Incomplete/vga_timing.v:25]
 	Parameter H_ACTIVE bound to: 640 - type: integer 
 	Parameter H_FP bound to: 16 - type: integer 
 	Parameter H_SYNC bound to: 96 - type: integer 
@@ -52,22 +52,22 @@ INFO: [Synth 8-638] synthesizing module 'vga_timing' [C:/Users/sudan/Downloads/f
 	Parameter HS_END bound to: 752 - type: integer 
 	Parameter VS_START bound to: 490 - type: integer 
 	Parameter VS_END bound to: 492 - type: integer 
-INFO: [Synth 8-256] done synthesizing module 'vga_timing' (5#1) [C:/Users/sudan/Downloads/final_project/kit/asteroids_student/HDL_Incomplete/vga_timing.v:25]
-INFO: [Synth 8-638] synthesizing module 'game_logic' [C:/Users/sudan/Downloads/final_project/kit/asteroids_student/HDL_Incomplete/game_logic.v:17]
+INFO: [Synth 8-256] done synthesizing module 'vga_timing' (5#1) [C:/Users/da949990/fpga_design_5722/asteroids_student/HDL_Incomplete/vga_timing.v:25]
+INFO: [Synth 8-638] synthesizing module 'game_logic' [C:/Users/da949990/fpga_design_5722/asteroids_student/HDL_Incomplete/game_logic.v:17]
 	Parameter MEM_FILE bound to: games.mem - type: string 
-INFO: [Synth 8-638] synthesizing module 'game_rom' [C:/Users/sudan/Downloads/final_project/kit/asteroids_student/HDL_Incomplete/game_rom.v:11]
+INFO: [Synth 8-638] synthesizing module 'game_rom' [C:/Users/da949990/fpga_design_5722/asteroids_student/HDL_Incomplete/game_rom.v:11]
 	Parameter AW bound to: 11 - type: integer 
 	Parameter MEM_FILE bound to: games.mem - type: string 
-INFO: [Synth 8-638] synthesizing module 'game_rom_bmg' [C:/Users/sudan/Downloads/final_project/kit/asteroids_student/vivado_proj/asteroids.runs/synth_1/.Xil/Vivado-50836-DESKTOP-8H87QI6/realtime/game_rom_bmg_stub.v:6]
-INFO: [Synth 8-256] done synthesizing module 'game_rom_bmg' (6#1) [C:/Users/sudan/Downloads/final_project/kit/asteroids_student/vivado_proj/asteroids.runs/synth_1/.Xil/Vivado-50836-DESKTOP-8H87QI6/realtime/game_rom_bmg_stub.v:6]
-INFO: [Synth 8-256] done synthesizing module 'game_rom' (7#1) [C:/Users/sudan/Downloads/final_project/kit/asteroids_student/HDL_Incomplete/game_rom.v:11]
-INFO: [Synth 8-638] synthesizing module 'obj_ram' [C:/Users/sudan/Downloads/final_project/kit/asteroids_student/HDL_Incomplete/obj_ram.v:10]
+INFO: [Synth 8-638] synthesizing module 'game_rom_bmg' [C:/Users/da949990/fpga_design_5722/asteroids_student/vivado_proj/asteroids.runs/synth_1/.Xil/Vivado-18352-CECS9QRHRY3/realtime/game_rom_bmg_stub.v:6]
+INFO: [Synth 8-256] done synthesizing module 'game_rom_bmg' (6#1) [C:/Users/da949990/fpga_design_5722/asteroids_student/vivado_proj/asteroids.runs/synth_1/.Xil/Vivado-18352-CECS9QRHRY3/realtime/game_rom_bmg_stub.v:6]
+INFO: [Synth 8-256] done synthesizing module 'game_rom' (7#1) [C:/Users/da949990/fpga_design_5722/asteroids_student/HDL_Incomplete/game_rom.v:11]
+INFO: [Synth 8-638] synthesizing module 'obj_ram' [C:/Users/da949990/fpga_design_5722/asteroids_student/HDL_Incomplete/obj_ram.v:10]
 	Parameter AW bound to: 6 - type: integer 
 	Parameter DW bound to: 96 - type: integer 
-INFO: [Synth 8-638] synthesizing module 'obj_ram_bmg' [C:/Users/sudan/Downloads/final_project/kit/asteroids_student/vivado_proj/asteroids.runs/synth_1/.Xil/Vivado-50836-DESKTOP-8H87QI6/realtime/obj_ram_bmg_stub.v:6]
-INFO: [Synth 8-256] done synthesizing module 'obj_ram_bmg' (8#1) [C:/Users/sudan/Downloads/final_project/kit/asteroids_student/vivado_proj/asteroids.runs/synth_1/.Xil/Vivado-50836-DESKTOP-8H87QI6/realtime/obj_ram_bmg_stub.v:6]
-INFO: [Synth 8-256] done synthesizing module 'obj_ram' (9#1) [C:/Users/sudan/Downloads/final_project/kit/asteroids_student/HDL_Incomplete/obj_ram.v:10]
-INFO: [Synth 8-638] synthesizing module 'game_loader' [C:/Users/sudan/Downloads/final_project/kit/asteroids_student/HDL_Incomplete/game_loader.v:18]
+INFO: [Synth 8-638] synthesizing module 'obj_ram_bmg' [C:/Users/da949990/fpga_design_5722/asteroids_student/vivado_proj/asteroids.runs/synth_1/.Xil/Vivado-18352-CECS9QRHRY3/realtime/obj_ram_bmg_stub.v:6]
+INFO: [Synth 8-256] done synthesizing module 'obj_ram_bmg' (8#1) [C:/Users/da949990/fpga_design_5722/asteroids_student/vivado_proj/asteroids.runs/synth_1/.Xil/Vivado-18352-CECS9QRHRY3/realtime/obj_ram_bmg_stub.v:6]
+INFO: [Synth 8-256] done synthesizing module 'obj_ram' (9#1) [C:/Users/da949990/fpga_design_5722/asteroids_student/HDL_Incomplete/obj_ram.v:10]
+INFO: [Synth 8-638] synthesizing module 'game_loader' [C:/Users/da949990/fpga_design_5722/asteroids_student/HDL_Incomplete/game_loader.v:18]
 	Parameter L_IDLE bound to: 4'b0000 
 	Parameter L_DIR bound to: 4'b0001 
 	Parameter L_DIRW bound to: 4'b0010 
@@ -79,8 +79,8 @@ INFO: [Synth 8-638] synthesizing module 'game_loader' [C:/Users/sudan/Downloads/
 	Parameter L_OBJW bound to: 4'b1000 
 	Parameter L_OBJWR bound to: 4'b1001 
 	Parameter L_FIN bound to: 4'b1010 
-INFO: [Synth 8-256] done synthesizing module 'game_loader' (10#1) [C:/Users/sudan/Downloads/final_project/kit/asteroids_student/HDL_Incomplete/game_loader.v:18]
-INFO: [Synth 8-638] synthesizing module 'game_engine' [C:/Users/sudan/Downloads/final_project/kit/asteroids_student/HDL_Incomplete/game_engine.v:30]
+INFO: [Synth 8-256] done synthesizing module 'game_loader' (10#1) [C:/Users/da949990/fpga_design_5722/asteroids_student/HDL_Incomplete/game_loader.v:18]
+INFO: [Synth 8-638] synthesizing module 'game_engine' [C:/Users/da949990/fpga_design_5722/asteroids_student/HDL_Incomplete/game_engine.v:30]
 	Parameter S_IDLE bound to: 6'b000000 
 	Parameter S_P1_ADDR bound to: 6'b000001 
 	Parameter S_P1_LOAD bound to: 6'b000010 
@@ -139,40 +139,40 @@ INFO: [Synth 8-638] synthesizing module 'game_engine' [C:/Users/sudan/Downloads/
 	Parameter S_WR_LOAD bound to: 6'b110111 
 	Parameter S_WR_CHK bound to: 6'b111000 
 	Parameter S_WR_WR bound to: 6'b111001 
-INFO: [Synth 8-638] synthesizing module 'ge_boundary' [C:/Users/sudan/Downloads/final_project/kit/asteroids_student/HDL_Incomplete/ge_units.v:175]
-INFO: [Synth 8-256] done synthesizing module 'ge_boundary' (11#1) [C:/Users/sudan/Downloads/final_project/kit/asteroids_student/HDL_Incomplete/ge_units.v:175]
-INFO: [Synth 8-638] synthesizing module 'ge_collide' [C:/Users/sudan/Downloads/final_project/kit/asteroids_student/HDL_Incomplete/ge_units.v:40]
-INFO: [Synth 8-256] done synthesizing module 'ge_collide' (12#1) [C:/Users/sudan/Downloads/final_project/kit/asteroids_student/HDL_Incomplete/ge_units.v:40]
-INFO: [Synth 8-638] synthesizing module 'ge_response' [C:/Users/sudan/Downloads/final_project/kit/asteroids_student/HDL_Incomplete/ge_units.v:95]
-INFO: [Synth 8-256] done synthesizing module 'ge_response' (13#1) [C:/Users/sudan/Downloads/final_project/kit/asteroids_student/HDL_Incomplete/ge_units.v:95]
-INFO: [Synth 8-638] synthesizing module 'ge_spawn' [C:/Users/sudan/Downloads/final_project/kit/asteroids_student/HDL_Incomplete/ge_units.v:282]
-INFO: [Synth 8-256] done synthesizing module 'ge_spawn' (14#1) [C:/Users/sudan/Downloads/final_project/kit/asteroids_student/HDL_Incomplete/ge_units.v:282]
-INFO: [Synth 8-638] synthesizing module 'ge_split' [C:/Users/sudan/Downloads/final_project/kit/asteroids_student/HDL_Incomplete/ge_units.v:330]
-INFO: [Synth 8-256] done synthesizing module 'ge_split' (15#1) [C:/Users/sudan/Downloads/final_project/kit/asteroids_student/HDL_Incomplete/ge_units.v:330]
-INFO: [Synth 8-256] done synthesizing module 'game_engine' (16#1) [C:/Users/sudan/Downloads/final_project/kit/asteroids_student/HDL_Incomplete/game_engine.v:30]
-INFO: [Synth 8-4471] merging register 'load_ack_reg' into 'ld_start_reg' [C:/Users/sudan/Downloads/final_project/kit/asteroids_student/HDL_Incomplete/game_logic.v:140]
-WARNING: [Synth 8-6014] Unused sequential element load_ack_reg was removed.  [C:/Users/sudan/Downloads/final_project/kit/asteroids_student/HDL_Incomplete/game_logic.v:140]
-INFO: [Synth 8-256] done synthesizing module 'game_logic' (17#1) [C:/Users/sudan/Downloads/final_project/kit/asteroids_student/HDL_Incomplete/game_logic.v:17]
-INFO: [Synth 8-638] synthesizing module 'vga_render' [C:/Users/sudan/Downloads/final_project/kit/asteroids_student/HDL_Incomplete/vga_render.v:18]
+INFO: [Synth 8-638] synthesizing module 'ge_boundary' [C:/Users/da949990/fpga_design_5722/asteroids_student/HDL_Incomplete/ge_units.v:175]
+INFO: [Synth 8-256] done synthesizing module 'ge_boundary' (11#1) [C:/Users/da949990/fpga_design_5722/asteroids_student/HDL_Incomplete/ge_units.v:175]
+INFO: [Synth 8-638] synthesizing module 'ge_collide' [C:/Users/da949990/fpga_design_5722/asteroids_student/HDL_Incomplete/ge_units.v:40]
+INFO: [Synth 8-256] done synthesizing module 'ge_collide' (12#1) [C:/Users/da949990/fpga_design_5722/asteroids_student/HDL_Incomplete/ge_units.v:40]
+INFO: [Synth 8-638] synthesizing module 'ge_response' [C:/Users/da949990/fpga_design_5722/asteroids_student/HDL_Incomplete/ge_units.v:95]
+INFO: [Synth 8-256] done synthesizing module 'ge_response' (13#1) [C:/Users/da949990/fpga_design_5722/asteroids_student/HDL_Incomplete/ge_units.v:95]
+INFO: [Synth 8-638] synthesizing module 'ge_spawn' [C:/Users/da949990/fpga_design_5722/asteroids_student/HDL_Incomplete/ge_units.v:282]
+INFO: [Synth 8-256] done synthesizing module 'ge_spawn' (14#1) [C:/Users/da949990/fpga_design_5722/asteroids_student/HDL_Incomplete/ge_units.v:282]
+INFO: [Synth 8-638] synthesizing module 'ge_split' [C:/Users/da949990/fpga_design_5722/asteroids_student/HDL_Incomplete/ge_units.v:330]
+INFO: [Synth 8-256] done synthesizing module 'ge_split' (15#1) [C:/Users/da949990/fpga_design_5722/asteroids_student/HDL_Incomplete/ge_units.v:330]
+INFO: [Synth 8-256] done synthesizing module 'game_engine' (16#1) [C:/Users/da949990/fpga_design_5722/asteroids_student/HDL_Incomplete/game_engine.v:30]
+INFO: [Synth 8-4471] merging register 'load_ack_reg' into 'ld_start_reg' [C:/Users/da949990/fpga_design_5722/asteroids_student/HDL_Incomplete/game_logic.v:140]
+WARNING: [Synth 8-6014] Unused sequential element load_ack_reg was removed.  [C:/Users/da949990/fpga_design_5722/asteroids_student/HDL_Incomplete/game_logic.v:140]
+INFO: [Synth 8-256] done synthesizing module 'game_logic' (17#1) [C:/Users/da949990/fpga_design_5722/asteroids_student/HDL_Incomplete/game_logic.v:17]
+INFO: [Synth 8-638] synthesizing module 'vga_render' [C:/Users/da949990/fpga_design_5722/asteroids_student/HDL_Incomplete/vga_render.v:18]
 	Parameter N_SLOTS bound to: 32 - type: integer 
-INFO: [Synth 8-638] synthesizing module 'binary2bcd' [C:/Users/sudan/Downloads/final_project/kit/asteroids_student/HDL_Incomplete/binary2bcd.v:18]
+INFO: [Synth 8-638] synthesizing module 'binary2bcd' [C:/Users/da949990/fpga_design_5722/asteroids_student/HDL_Incomplete/binary2bcd.v:18]
 	Parameter S_IDLE bound to: 2'b00 
 	Parameter S_ADD bound to: 2'b01 
 	Parameter S_SHIFT bound to: 2'b10 
 	Parameter S_DONE bound to: 2'b11 
-INFO: [Synth 8-256] done synthesizing module 'binary2bcd' (18#1) [C:/Users/sudan/Downloads/final_project/kit/asteroids_student/HDL_Incomplete/binary2bcd.v:18]
-INFO: [Synth 8-638] synthesizing module 'hud_digits' [C:/Users/sudan/Downloads/final_project/kit/asteroids_student/HDL_Incomplete/vga_render.v:289]
-INFO: [Synth 8-256] done synthesizing module 'hud_digits' (19#1) [C:/Users/sudan/Downloads/final_project/kit/asteroids_student/HDL_Incomplete/vga_render.v:289]
-INFO: [Synth 8-638] synthesizing module 'hud_pips' [C:/Users/sudan/Downloads/final_project/kit/asteroids_student/HDL_Incomplete/vga_render.v:359]
-INFO: [Synth 8-256] done synthesizing module 'hud_pips' (20#1) [C:/Users/sudan/Downloads/final_project/kit/asteroids_student/HDL_Incomplete/vga_render.v:359]
-INFO: [Synth 8-256] done synthesizing module 'vga_render' (21#1) [C:/Users/sudan/Downloads/final_project/kit/asteroids_student/HDL_Incomplete/vga_render.v:18]
-INFO: [Synth 8-256] done synthesizing module 'game_core' (22#1) [C:/Users/sudan/Downloads/final_project/kit/asteroids_student/HDL_Incomplete/game_core.v:6]
-INFO: [Synth 8-638] synthesizing module 'sevenseg' [C:/Users/sudan/Downloads/final_project/kit/asteroids_student/HDL_Incomplete/sevenseg.v:5]
+INFO: [Synth 8-256] done synthesizing module 'binary2bcd' (18#1) [C:/Users/da949990/fpga_design_5722/asteroids_student/HDL_Incomplete/binary2bcd.v:18]
+INFO: [Synth 8-638] synthesizing module 'hud_digits' [C:/Users/da949990/fpga_design_5722/asteroids_student/HDL_Incomplete/vga_render.v:289]
+INFO: [Synth 8-256] done synthesizing module 'hud_digits' (19#1) [C:/Users/da949990/fpga_design_5722/asteroids_student/HDL_Incomplete/vga_render.v:289]
+INFO: [Synth 8-638] synthesizing module 'hud_pips' [C:/Users/da949990/fpga_design_5722/asteroids_student/HDL_Incomplete/vga_render.v:359]
+INFO: [Synth 8-256] done synthesizing module 'hud_pips' (20#1) [C:/Users/da949990/fpga_design_5722/asteroids_student/HDL_Incomplete/vga_render.v:359]
+INFO: [Synth 8-256] done synthesizing module 'vga_render' (21#1) [C:/Users/da949990/fpga_design_5722/asteroids_student/HDL_Incomplete/vga_render.v:18]
+INFO: [Synth 8-256] done synthesizing module 'game_core' (22#1) [C:/Users/da949990/fpga_design_5722/asteroids_student/HDL_Incomplete/game_core.v:6]
+INFO: [Synth 8-638] synthesizing module 'sevenseg' [C:/Users/da949990/fpga_design_5722/asteroids_student/HDL_Incomplete/sevenseg.v:5]
 	Parameter REFRESH_BITS bound to: 18 - type: integer 
-INFO: [Synth 8-256] done synthesizing module 'sevenseg' (23#1) [C:/Users/sudan/Downloads/final_project/kit/asteroids_student/HDL_Incomplete/sevenseg.v:5]
-INFO: [Synth 8-256] done synthesizing module 'top_basys3' (24#1) [C:/Users/sudan/Downloads/final_project/kit/asteroids_student/HDL_Incomplete/top_basys3.v:29]
+INFO: [Synth 8-256] done synthesizing module 'sevenseg' (23#1) [C:/Users/da949990/fpga_design_5722/asteroids_student/HDL_Incomplete/sevenseg.v:5]
+INFO: [Synth 8-256] done synthesizing module 'top_basys3' (24#1) [C:/Users/da949990/fpga_design_5722/asteroids_student/HDL_Incomplete/top_basys3.v:29]
 ---------------------------------------------------------------------------------
-Finished RTL Elaboration : Time (s): cpu = 00:00:05 ; elapsed = 00:00:04 . Memory (MB): peak = 507.453 ; gain = 202.301
+Finished RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:04 . Memory (MB): peak = 457.332 ; gain = 200.477
 ---------------------------------------------------------------------------------
 
 Report Check Netlist: 
@@ -182,38 +182,38 @@ Report Check Netlist:
 |1     |multi_driven_nets |      0|        0|Passed |Multi driven nets |
 +------+------------------+-------+---------+-------+------------------+
 ---------------------------------------------------------------------------------
-Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 507.453 ; gain = 202.301
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:03 ; elapsed = 00:00:04 . Memory (MB): peak = 457.332 ; gain = 200.477
 ---------------------------------------------------------------------------------
 INFO: [Device 21-403] Loading part xc7a35tcpg236-1
 INFO: [Project 1-570] Preparing netlist for logic optimization
 
 Processing XDC Constraints
 Initializing timing engine
-Parsing XDC File [C:/Users/sudan/Downloads/final_project/kit/asteroids_student/vivado_proj/asteroids.runs/synth_1/.Xil/Vivado-50836-DESKTOP-8H87QI6/dcp2/game_rom_bmg_in_context.xdc] for cell 'u_core/u_logic/u_rom/u_bmg'
-Finished Parsing XDC File [C:/Users/sudan/Downloads/final_project/kit/asteroids_student/vivado_proj/asteroids.runs/synth_1/.Xil/Vivado-50836-DESKTOP-8H87QI6/dcp2/game_rom_bmg_in_context.xdc] for cell 'u_core/u_logic/u_rom/u_bmg'
-Parsing XDC File [C:/Users/sudan/Downloads/final_project/kit/asteroids_student/vivado_proj/asteroids.runs/synth_1/.Xil/Vivado-50836-DESKTOP-8H87QI6/dcp3/obj_ram_bmg_in_context.xdc] for cell 'u_core/u_logic/u_obj_ram/u_bmg'
-Finished Parsing XDC File [C:/Users/sudan/Downloads/final_project/kit/asteroids_student/vivado_proj/asteroids.runs/synth_1/.Xil/Vivado-50836-DESKTOP-8H87QI6/dcp3/obj_ram_bmg_in_context.xdc] for cell 'u_core/u_logic/u_obj_ram/u_bmg'
-Parsing XDC File [C:/Users/sudan/Downloads/final_project/kit/asteroids_student/HDL_Incomplete/basys3.xdc]
-Finished Parsing XDC File [C:/Users/sudan/Downloads/final_project/kit/asteroids_student/HDL_Incomplete/basys3.xdc]
-INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [C:/Users/sudan/Downloads/final_project/kit/asteroids_student/HDL_Incomplete/basys3.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/top_basys3_propImpl.xdc].
+Parsing XDC File [C:/Users/da949990/fpga_design_5722/asteroids_student/vivado_proj/asteroids.runs/synth_1/.Xil/Vivado-18352-CECS9QRHRY3/dcp2/game_rom_bmg_in_context.xdc] for cell 'u_core/u_logic/u_rom/u_bmg'
+Finished Parsing XDC File [C:/Users/da949990/fpga_design_5722/asteroids_student/vivado_proj/asteroids.runs/synth_1/.Xil/Vivado-18352-CECS9QRHRY3/dcp2/game_rom_bmg_in_context.xdc] for cell 'u_core/u_logic/u_rom/u_bmg'
+Parsing XDC File [C:/Users/da949990/fpga_design_5722/asteroids_student/vivado_proj/asteroids.runs/synth_1/.Xil/Vivado-18352-CECS9QRHRY3/dcp3/obj_ram_bmg_in_context.xdc] for cell 'u_core/u_logic/u_obj_ram/u_bmg'
+Finished Parsing XDC File [C:/Users/da949990/fpga_design_5722/asteroids_student/vivado_proj/asteroids.runs/synth_1/.Xil/Vivado-18352-CECS9QRHRY3/dcp3/obj_ram_bmg_in_context.xdc] for cell 'u_core/u_logic/u_obj_ram/u_bmg'
+Parsing XDC File [C:/Users/da949990/fpga_design_5722/asteroids_student/HDL_Incomplete/basys3.xdc]
+Finished Parsing XDC File [C:/Users/da949990/fpga_design_5722/asteroids_student/HDL_Incomplete/basys3.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [C:/Users/da949990/fpga_design_5722/asteroids_student/HDL_Incomplete/basys3.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/top_basys3_propImpl.xdc].
 Resolution: To avoid this warning, move constraints listed in [.Xil/top_basys3_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
 Completed Processing XDC Constraints
 
 INFO: [Project 1-111] Unisim Transformation Summary:
 No Unisim elements were transformed.
 
-Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.005 . Memory (MB): peak = 851.230 ; gain = 0.000
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.006 . Memory (MB): peak = 802.176 ; gain = 0.000
 WARNING: [Timing 38-316] Clock period '20.000' specified during out-of-context synthesis of instance 'u_core/u_logic/u_obj_ram/u_bmg' at clock pin 'clka' is different from the actual clock period '10.000', this can lead to different synthesis results.
 WARNING: [Timing 38-316] Clock period '20.000' specified during out-of-context synthesis of instance 'u_core/u_logic/u_rom/u_bmg' at clock pin 'clka' is different from the actual clock period '10.000', this can lead to different synthesis results.
 ---------------------------------------------------------------------------------
-Finished Constraint Validation : Time (s): cpu = 00:00:17 ; elapsed = 00:00:17 . Memory (MB): peak = 852.773 ; gain = 547.621
+Finished Constraint Validation : Time (s): cpu = 00:00:09 ; elapsed = 00:00:11 . Memory (MB): peak = 803.691 ; gain = 546.836
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Loading Part and Timing Information
 ---------------------------------------------------------------------------------
 Loading part: xc7a35tcpg236-1
 ---------------------------------------------------------------------------------
-Finished Loading Part and Timing Information : Time (s): cpu = 00:00:17 ; elapsed = 00:00:17 . Memory (MB): peak = 852.773 ; gain = 547.621
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:09 ; elapsed = 00:00:11 . Memory (MB): peak = 803.691 ; gain = 546.836
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Applying 'set_property' XDC Constraints
@@ -221,21 +221,21 @@ Start Applying 'set_property' XDC Constraints
 Applied set_property DONT_TOUCH = true for u_core/u_logic/u_obj_ram/u_bmg. (constraint file  auto generated constraint, line ).
 Applied set_property DONT_TOUCH = true for u_core/u_logic/u_rom/u_bmg. (constraint file  auto generated constraint, line ).
 ---------------------------------------------------------------------------------
-Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:17 ; elapsed = 00:00:17 . Memory (MB): peak = 852.773 ; gain = 547.621
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:09 ; elapsed = 00:00:11 . Memory (MB): peak = 803.691 ; gain = 546.836
 ---------------------------------------------------------------------------------
-WARNING: [Synth 8-6014] Unused sequential element cnt_reg was removed.  [C:/Users/sudan/Downloads/final_project/kit/asteroids_student/HDL_Incomplete/buttons.v:42]
+WARNING: [Synth 8-6014] Unused sequential element cnt_reg was removed.  [C:/Users/da949990/fpga_design_5722/asteroids_student/HDL_Incomplete/buttons.v:42]
 INFO: [Synth 8-5544] ROM "valid" won't be mapped to Block RAM because address size (4) smaller than threshold (5)
 INFO: [Synth 8-5544] ROM "frame_err" won't be mapped to Block RAM because address size (4) smaller than threshold (5)
-WARNING: [Synth 8-6014] Unused sequential element c_cnt_reg was removed.  [C:/Users/sudan/Downloads/final_project/kit/asteroids_student/HDL_Incomplete/ps2_rx.v:46]
-WARNING: [Synth 8-6014] Unused sequential element d_cnt_reg was removed.  [C:/Users/sudan/Downloads/final_project/kit/asteroids_student/HDL_Incomplete/ps2_rx.v:46]
-WARNING: [Synth 8-6014] Unused sequential element idle_reg was removed.  [C:/Users/sudan/Downloads/final_project/kit/asteroids_student/HDL_Incomplete/ps2_rx.v:96]
+WARNING: [Synth 8-6014] Unused sequential element c_cnt_reg was removed.  [C:/Users/da949990/fpga_design_5722/asteroids_student/HDL_Incomplete/ps2_rx.v:46]
+WARNING: [Synth 8-6014] Unused sequential element d_cnt_reg was removed.  [C:/Users/da949990/fpga_design_5722/asteroids_student/HDL_Incomplete/ps2_rx.v:46]
+WARNING: [Synth 8-6014] Unused sequential element idle_reg was removed.  [C:/Users/da949990/fpga_design_5722/asteroids_student/HDL_Incomplete/ps2_rx.v:96]
 INFO: [Synth 8-5546] ROM "hit" won't be mapped to RAM because it is too sparse
 INFO: [Synth 8-5546] ROM "idx" won't be mapped to RAM because it is too sparse
 INFO: [Synth 8-5546] ROM "ext" won't be mapped to RAM because it is too sparse
 INFO: [Synth 8-5546] ROM "brk" won't be mapped to RAM because it is too sparse
 INFO: [Synth 8-5546] ROM "brk" won't be mapped to RAM because it is too sparse
 INFO: [Synth 8-5546] ROM "vcount" won't be mapped to RAM because it is too sparse
-INFO: [Synth 8-5818] HDL ADVISOR - The operator resource <adder> is shared. To prevent sharing consider applying a KEEP on the output of the operator [C:/Users/sudan/Downloads/final_project/kit/asteroids_student/HDL_Incomplete/game_loader.v:96]
+INFO: [Synth 8-5818] HDL ADVISOR - The operator resource <adder> is shared. To prevent sharing consider applying a KEEP on the output of the operator [C:/Users/da949990/fpga_design_5722/asteroids_student/HDL_Incomplete/game_loader.v:96]
 INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'game_loader'
 INFO: [Synth 8-5546] ROM "i" won't be mapped to RAM because it is too sparse
 INFO: [Synth 8-5544] ROM "ram_we" won't be mapped to Block RAM because address size (4) smaller than threshold (5)
@@ -245,15 +245,15 @@ INFO: [Synth 8-5546] ROM "state" won't be mapped to RAM because it is too sparse
 INFO: [Synth 8-5544] ROM "state" won't be mapped to Block RAM because address size (2) smaller than threshold (5)
 INFO: [Synth 8-5544] ROM "state" won't be mapped to Block RAM because address size (1) smaller than threshold (5)
 INFO: [Synth 8-5544] ROM "state" won't be mapped to Block RAM because address size (1) smaller than threshold (5)
-INFO: [Synth 8-5818] HDL ADVISOR - The operator resource <adder> is shared. To prevent sharing consider applying a KEEP on the output of the operator [C:/Users/sudan/Downloads/final_project/kit/asteroids_student/HDL_Incomplete/ge_units.v:146]
-INFO: [Synth 8-5818] HDL ADVISOR - The operator resource <adder> is shared. To prevent sharing consider applying a KEEP on the output of the operator [C:/Users/sudan/Downloads/final_project/kit/asteroids_student/HDL_Incomplete/ge_units.v:153]
-INFO: [Synth 8-5818] HDL ADVISOR - The operator resource <adder> is shared. To prevent sharing consider applying a KEEP on the output of the operator [C:/Users/sudan/Downloads/final_project/kit/asteroids_student/HDL_Incomplete/ge_units.v:128]
-INFO: [Synth 8-5818] HDL ADVISOR - The operator resource <adder> is shared. To prevent sharing consider applying a KEEP on the output of the operator [C:/Users/sudan/Downloads/final_project/kit/asteroids_student/HDL_Incomplete/ge_units.v:128]
-INFO: [Synth 8-5818] HDL ADVISOR - The operator resource <adder> is shared. To prevent sharing consider applying a KEEP on the output of the operator [C:/Users/sudan/Downloads/final_project/kit/asteroids_student/HDL_Incomplete/ge_units.v:312]
-INFO: [Synth 8-5818] HDL ADVISOR - The operator resource <adder> is shared. To prevent sharing consider applying a KEEP on the output of the operator [C:/Users/sudan/Downloads/final_project/kit/asteroids_student/HDL_Incomplete/ge_units.v:313]
-INFO: [Synth 8-5818] HDL ADVISOR - The operator resource <adder> is shared. To prevent sharing consider applying a KEEP on the output of the operator [C:/Users/sudan/Downloads/final_project/kit/asteroids_student/HDL_Incomplete/ge_units.v:313]
-INFO: [Synth 8-5818] HDL ADVISOR - The operator resource <adder> is shared. To prevent sharing consider applying a KEEP on the output of the operator [C:/Users/sudan/Downloads/final_project/kit/asteroids_student/HDL_Incomplete/game_engine.v:416]
-INFO: [Synth 8-5818] HDL ADVISOR - The operator resource <adder> is shared. To prevent sharing consider applying a KEEP on the output of the operator [C:/Users/sudan/Downloads/final_project/kit/asteroids_student/HDL_Incomplete/game_engine.v:356]
+INFO: [Synth 8-5818] HDL ADVISOR - The operator resource <adder> is shared. To prevent sharing consider applying a KEEP on the output of the operator [C:/Users/da949990/fpga_design_5722/asteroids_student/HDL_Incomplete/ge_units.v:146]
+INFO: [Synth 8-5818] HDL ADVISOR - The operator resource <adder> is shared. To prevent sharing consider applying a KEEP on the output of the operator [C:/Users/da949990/fpga_design_5722/asteroids_student/HDL_Incomplete/ge_units.v:153]
+INFO: [Synth 8-5818] HDL ADVISOR - The operator resource <adder> is shared. To prevent sharing consider applying a KEEP on the output of the operator [C:/Users/da949990/fpga_design_5722/asteroids_student/HDL_Incomplete/ge_units.v:128]
+INFO: [Synth 8-5818] HDL ADVISOR - The operator resource <adder> is shared. To prevent sharing consider applying a KEEP on the output of the operator [C:/Users/da949990/fpga_design_5722/asteroids_student/HDL_Incomplete/ge_units.v:128]
+INFO: [Synth 8-5818] HDL ADVISOR - The operator resource <adder> is shared. To prevent sharing consider applying a KEEP on the output of the operator [C:/Users/da949990/fpga_design_5722/asteroids_student/HDL_Incomplete/ge_units.v:312]
+INFO: [Synth 8-5818] HDL ADVISOR - The operator resource <adder> is shared. To prevent sharing consider applying a KEEP on the output of the operator [C:/Users/da949990/fpga_design_5722/asteroids_student/HDL_Incomplete/ge_units.v:313]
+INFO: [Synth 8-5818] HDL ADVISOR - The operator resource <adder> is shared. To prevent sharing consider applying a KEEP on the output of the operator [C:/Users/da949990/fpga_design_5722/asteroids_student/HDL_Incomplete/ge_units.v:313]
+INFO: [Synth 8-5818] HDL ADVISOR - The operator resource <adder> is shared. To prevent sharing consider applying a KEEP on the output of the operator [C:/Users/da949990/fpga_design_5722/asteroids_student/HDL_Incomplete/game_engine.v:416]
+INFO: [Synth 8-5818] HDL ADVISOR - The operator resource <adder> is shared. To prevent sharing consider applying a KEEP on the output of the operator [C:/Users/da949990/fpga_design_5722/asteroids_student/HDL_Incomplete/game_engine.v:356]
 INFO: [Synth 8-5544] ROM "state" won't be mapped to Block RAM because address size (3) smaller than threshold (5)
 INFO: [Synth 8-5544] ROM "rl_ret" won't be mapped to Block RAM because address size (3) smaller than threshold (5)
 INFO: [Synth 8-5544] ROM "state" won't be mapped to Block RAM because address size (3) smaller than threshold (5)
@@ -299,9 +299,9 @@ INFO: [Synth 8-5544] ROM "b_dirty" won't be mapped to Block RAM because address 
 INFO: [Synth 8-5544] ROM "spl_n" won't be mapped to Block RAM because address size (3) smaller than threshold (5)
 INFO: [Synth 8-5544] ROM "p_x" won't be mapped to Block RAM because address size (3) smaller than threshold (5)
 INFO: [Synth 8-5544] ROM "st" won't be mapped to Block RAM because address size (3) smaller than threshold (5)
-INFO: [Synth 8-41] '_-' operator could not be merged with '+' operator due to loss of accuracy [C:/Users/sudan/Downloads/final_project/kit/asteroids_student/HDL_Incomplete/vga_render.v:116]
-INFO: [Synth 8-41] '_-' operator could not be merged with '+' operator due to loss of accuracy [C:/Users/sudan/Downloads/final_project/kit/asteroids_student/HDL_Incomplete/vga_render.v:116]
-INFO: [Synth 8-41] '_-' operator could not be merged with '+' operator due to loss of accuracy [C:/Users/sudan/Downloads/final_project/kit/asteroids_student/HDL_Incomplete/vga_render.v:116]
+INFO: [Synth 8-41] '_-' operator could not be merged with '+' operator due to loss of accuracy [C:/Users/da949990/fpga_design_5722/asteroids_student/HDL_Incomplete/vga_render.v:116]
+INFO: [Synth 8-41] '_-' operator could not be merged with '+' operator due to loss of accuracy [C:/Users/da949990/fpga_design_5722/asteroids_student/HDL_Incomplete/vga_render.v:116]
+INFO: [Synth 8-41] '_-' operator could not be merged with '+' operator due to loss of accuracy [C:/Users/da949990/fpga_design_5722/asteroids_student/HDL_Incomplete/vga_render.v:116]
 INFO: [Synth 8-5546] ROM "slot_xs_reg[0]" won't be mapped to RAM because it is too sparse
 INFO: [Synth 8-5546] ROM "slot_xs_reg[1]" won't be mapped to RAM because it is too sparse
 INFO: [Synth 8-5546] ROM "slot_xs_reg[2]" won't be mapped to RAM because it is too sparse
@@ -336,10 +336,10 @@ INFO: [Synth 8-5546] ROM "slot_xs_reg[30]" won't be mapped to RAM because it is 
 INFO: [Synth 8-5546] ROM "slot_xs_reg[31]" won't be mapped to RAM because it is too sparse
 INFO: [Synth 8-5546] ROM "scanning" won't be mapped to RAM because it is too sparse
 INFO: [Synth 8-5544] ROM "idx20" won't be mapped to Block RAM because address size (2) smaller than threshold (5)
-WARNING: [Synth 8-6014] Unused sequential element sc_i_reg was removed.  [C:/Users/sudan/Downloads/final_project/kit/asteroids_student/HDL_Incomplete/vga_render.v:74]
-WARNING: [Synth 8-6014] Unused sequential element sc_cnt_reg was removed.  [C:/Users/sudan/Downloads/final_project/kit/asteroids_student/HDL_Incomplete/vga_render.v:136]
-WARNING: [Synth 8-6014] Unused sequential element cnt_reg was removed.  [C:/Users/sudan/Downloads/final_project/kit/asteroids_student/HDL_Incomplete/sevenseg.v:39]
-WARNING: [Synth 8-6014] Unused sequential element por_cnt_reg was removed.  [C:/Users/sudan/Downloads/final_project/kit/asteroids_student/HDL_Incomplete/top_basys3.v:58]
+WARNING: [Synth 8-6014] Unused sequential element sc_i_reg was removed.  [C:/Users/da949990/fpga_design_5722/asteroids_student/HDL_Incomplete/vga_render.v:74]
+WARNING: [Synth 8-6014] Unused sequential element sc_cnt_reg was removed.  [C:/Users/da949990/fpga_design_5722/asteroids_student/HDL_Incomplete/vga_render.v:136]
+WARNING: [Synth 8-6014] Unused sequential element cnt_reg was removed.  [C:/Users/da949990/fpga_design_5722/asteroids_student/HDL_Incomplete/sevenseg.v:39]
+WARNING: [Synth 8-6014] Unused sequential element por_cnt_reg was removed.  [C:/Users/da949990/fpga_design_5722/asteroids_student/HDL_Incomplete/top_basys3.v:58]
 ---------------------------------------------------------------------------------------------------
                    State |                     New Encoding |                Previous Encoding 
 ---------------------------------------------------------------------------------------------------
@@ -357,7 +357,7 @@ WARNING: [Synth 8-6014] Unused sequential element por_cnt_reg was removed.  [C:/
 ---------------------------------------------------------------------------------------------------
 INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'sequential' in module 'game_loader'
 ---------------------------------------------------------------------------------
-Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:21 ; elapsed = 00:00:22 . Memory (MB): peak = 852.773 ; gain = 547.621
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:12 ; elapsed = 00:00:14 . Memory (MB): peak = 803.691 ; gain = 546.836
 ---------------------------------------------------------------------------------
 
 Report RTL Partitions: 
@@ -782,26 +782,26 @@ Finished Part Resource Summary
 ---------------------------------------------------------------------------------
 Start Cross Boundary and Area Optimization
 ---------------------------------------------------------------------------------
-WARNING: [Synth 8-6014] Unused sequential element cnt_reg was removed.  [C:/Users/sudan/Downloads/final_project/kit/asteroids_student/HDL_Incomplete/buttons.v:42]
-WARNING: [Synth 8-6014] Unused sequential element cnt_reg was removed.  [C:/Users/sudan/Downloads/final_project/kit/asteroids_student/HDL_Incomplete/buttons.v:42]
-WARNING: [Synth 8-6014] Unused sequential element cnt_reg was removed.  [C:/Users/sudan/Downloads/final_project/kit/asteroids_student/HDL_Incomplete/buttons.v:42]
-WARNING: [Synth 8-6014] Unused sequential element cnt_reg was removed.  [C:/Users/sudan/Downloads/final_project/kit/asteroids_student/HDL_Incomplete/buttons.v:42]
-WARNING: [Synth 8-6014] Unused sequential element cnt_reg was removed.  [C:/Users/sudan/Downloads/final_project/kit/asteroids_student/HDL_Incomplete/buttons.v:42]
-WARNING: [Synth 8-6014] Unused sequential element c_cnt_reg was removed.  [C:/Users/sudan/Downloads/final_project/kit/asteroids_student/HDL_Incomplete/ps2_rx.v:46]
-WARNING: [Synth 8-6014] Unused sequential element idle_reg was removed.  [C:/Users/sudan/Downloads/final_project/kit/asteroids_student/HDL_Incomplete/ps2_rx.v:96]
-WARNING: [Synth 8-6014] Unused sequential element d_cnt_reg was removed.  [C:/Users/sudan/Downloads/final_project/kit/asteroids_student/HDL_Incomplete/ps2_rx.v:46]
+WARNING: [Synth 8-6014] Unused sequential element cnt_reg was removed.  [C:/Users/da949990/fpga_design_5722/asteroids_student/HDL_Incomplete/buttons.v:42]
+WARNING: [Synth 8-6014] Unused sequential element cnt_reg was removed.  [C:/Users/da949990/fpga_design_5722/asteroids_student/HDL_Incomplete/buttons.v:42]
+WARNING: [Synth 8-6014] Unused sequential element cnt_reg was removed.  [C:/Users/da949990/fpga_design_5722/asteroids_student/HDL_Incomplete/buttons.v:42]
+WARNING: [Synth 8-6014] Unused sequential element cnt_reg was removed.  [C:/Users/da949990/fpga_design_5722/asteroids_student/HDL_Incomplete/buttons.v:42]
+WARNING: [Synth 8-6014] Unused sequential element cnt_reg was removed.  [C:/Users/da949990/fpga_design_5722/asteroids_student/HDL_Incomplete/buttons.v:42]
+WARNING: [Synth 8-6014] Unused sequential element c_cnt_reg was removed.  [C:/Users/da949990/fpga_design_5722/asteroids_student/HDL_Incomplete/ps2_rx.v:46]
+WARNING: [Synth 8-6014] Unused sequential element idle_reg was removed.  [C:/Users/da949990/fpga_design_5722/asteroids_student/HDL_Incomplete/ps2_rx.v:96]
+WARNING: [Synth 8-6014] Unused sequential element d_cnt_reg was removed.  [C:/Users/da949990/fpga_design_5722/asteroids_student/HDL_Incomplete/ps2_rx.v:46]
 INFO: [Synth 8-5546] ROM "ext" won't be mapped to RAM because it is too sparse
 INFO: [Synth 8-5546] ROM "hit" won't be mapped to RAM because it is too sparse
 INFO: [Synth 8-5546] ROM "brk" won't be mapped to RAM because it is too sparse
 INFO: [Synth 8-5546] ROM "brk" won't be mapped to RAM because it is too sparse
 INFO: [Synth 8-5546] ROM "idx" won't be mapped to RAM because it is too sparse
-WARNING: [Synth 8-6014] Unused sequential element sc_i_reg was removed.  [C:/Users/sudan/Downloads/final_project/kit/asteroids_student/HDL_Incomplete/vga_render.v:74]
-WARNING: [Synth 8-6014] Unused sequential element sc_cnt_reg was removed.  [C:/Users/sudan/Downloads/final_project/kit/asteroids_student/HDL_Incomplete/vga_render.v:136]
+WARNING: [Synth 8-6014] Unused sequential element sc_i_reg was removed.  [C:/Users/da949990/fpga_design_5722/asteroids_student/HDL_Incomplete/vga_render.v:74]
+WARNING: [Synth 8-6014] Unused sequential element sc_cnt_reg was removed.  [C:/Users/da949990/fpga_design_5722/asteroids_student/HDL_Incomplete/vga_render.v:136]
 INFO: [Synth 8-5546] ROM "u_timing/vcount" won't be mapped to RAM because it is too sparse
-WARNING: [Synth 8-6014] Unused sequential element u_bcd1/done_reg was removed.  [C:/Users/sudan/Downloads/final_project/kit/asteroids_student/HDL_Incomplete/binary2bcd.v:55]
-WARNING: [Synth 8-6014] Unused sequential element u_bcd2/done_reg was removed.  [C:/Users/sudan/Downloads/final_project/kit/asteroids_student/HDL_Incomplete/binary2bcd.v:55]
-WARNING: [Synth 8-6014] Unused sequential element cnt_reg was removed.  [C:/Users/sudan/Downloads/final_project/kit/asteroids_student/HDL_Incomplete/sevenseg.v:39]
-WARNING: [Synth 8-6014] Unused sequential element por_cnt_reg was removed.  [C:/Users/sudan/Downloads/final_project/kit/asteroids_student/HDL_Incomplete/top_basys3.v:58]
+WARNING: [Synth 8-6014] Unused sequential element u_bcd1/done_reg was removed.  [C:/Users/da949990/fpga_design_5722/asteroids_student/HDL_Incomplete/binary2bcd.v:55]
+WARNING: [Synth 8-6014] Unused sequential element u_bcd2/done_reg was removed.  [C:/Users/da949990/fpga_design_5722/asteroids_student/HDL_Incomplete/binary2bcd.v:55]
+WARNING: [Synth 8-6014] Unused sequential element cnt_reg was removed.  [C:/Users/da949990/fpga_design_5722/asteroids_student/HDL_Incomplete/sevenseg.v:39]
+WARNING: [Synth 8-6014] Unused sequential element por_cnt_reg was removed.  [C:/Users/da949990/fpga_design_5722/asteroids_student/HDL_Incomplete/top_basys3.v:58]
 INFO: [Synth 8-3886] merging instance 'u_core/u_logic/u_engine/rs_ret_reg[4]' (FDRE) to 'u_core/u_logic/u_engine/rs_ret_reg[1]'
 INFO: [Synth 8-3886] merging instance 'u_core/u_logic/u_engine/rs_ret_reg[0]' (FDRE) to 'u_core/u_logic/u_engine/rs_ret_reg[3]'
 INFO: [Synth 8-3333] propagating constant 0 across sequential element (\u_core/u_logic/u_engine /\rs_ret_reg[5] )
@@ -894,7 +894,7 @@ WARNING: [Synth 8-3332] Sequential element (sw_s_reg[4]) is unused and will be r
 WARNING: [Synth 8-3332] Sequential element (sw_s_reg[3]) is unused and will be removed from module top_basys3.
 WARNING: [Synth 8-3332] Sequential element (sw_s_reg[2]) is unused and will be removed from module top_basys3.
 ---------------------------------------------------------------------------------
-Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:40 ; elapsed = 00:00:42 . Memory (MB): peak = 852.773 ; gain = 547.621
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:23 ; elapsed = 00:00:25 . Memory (MB): peak = 803.691 ; gain = 546.836
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start ROM, RAM, DSP and Shift Register Reporting
@@ -921,13 +921,13 @@ Report RTL Partitions:
 Start Applying XDC Timing Constraints
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:48 ; elapsed = 00:00:50 . Memory (MB): peak = 882.043 ; gain = 576.891
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:27 ; elapsed = 00:00:29 . Memory (MB): peak = 847.508 ; gain = 590.652
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Timing Optimization
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Timing Optimization : Time (s): cpu = 00:00:50 ; elapsed = 00:00:52 . Memory (MB): peak = 916.293 ; gain = 611.141
+Finished Timing Optimization : Time (s): cpu = 00:00:28 ; elapsed = 00:00:30 . Memory (MB): peak = 881.324 ; gain = 624.469
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start ROM, RAM, DSP and Shift Register Reporting
@@ -954,7 +954,7 @@ Start Technology Mapping
 ---------------------------------------------------------------------------------
 INFO: [Synth 8-3886] merging instance 'u_core/u_logic/u_engine/rs_ret_reg[3]' (FDRE) to 'u_core/u_logic/u_engine/evt_col_reg'
 ---------------------------------------------------------------------------------
-Finished Technology Mapping : Time (s): cpu = 00:00:53 ; elapsed = 00:00:55 . Memory (MB): peak = 975.289 ; gain = 670.137
+Finished Technology Mapping : Time (s): cpu = 00:00:29 ; elapsed = 00:00:32 . Memory (MB): peak = 940.535 ; gain = 683.680
 ---------------------------------------------------------------------------------
 
 Report RTL Partitions: 
@@ -978,7 +978,7 @@ Start Final Netlist Cleanup
 Finished Final Netlist Cleanup
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished IO Insertion : Time (s): cpu = 00:00:54 ; elapsed = 00:00:56 . Memory (MB): peak = 975.289 ; gain = 670.137
+Finished IO Insertion : Time (s): cpu = 00:00:30 ; elapsed = 00:00:32 . Memory (MB): peak = 940.535 ; gain = 683.680
 ---------------------------------------------------------------------------------
 
 Report Check Netlist: 
@@ -991,7 +991,7 @@ Report Check Netlist:
 Start Renaming Generated Instances
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Instances : Time (s): cpu = 00:00:54 ; elapsed = 00:00:56 . Memory (MB): peak = 975.289 ; gain = 670.137
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:30 ; elapsed = 00:00:32 . Memory (MB): peak = 940.535 ; gain = 683.680
 ---------------------------------------------------------------------------------
 
 Report RTL Partitions: 
@@ -1003,25 +1003,25 @@ Report RTL Partitions:
 Start Rebuilding User Hierarchy
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:55 ; elapsed = 00:00:56 . Memory (MB): peak = 975.289 ; gain = 670.137
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:30 ; elapsed = 00:00:33 . Memory (MB): peak = 940.535 ; gain = 683.680
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Ports
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Ports : Time (s): cpu = 00:00:55 ; elapsed = 00:00:56 . Memory (MB): peak = 975.289 ; gain = 670.137
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:30 ; elapsed = 00:00:33 . Memory (MB): peak = 940.535 ; gain = 683.680
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Handling Custom Attributes
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Handling Custom Attributes : Time (s): cpu = 00:00:55 ; elapsed = 00:00:56 . Memory (MB): peak = 975.289 ; gain = 670.137
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:30 ; elapsed = 00:00:33 . Memory (MB): peak = 940.535 ; gain = 683.680
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Nets
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Nets : Time (s): cpu = 00:00:55 ; elapsed = 00:00:56 . Memory (MB): peak = 975.289 ; gain = 670.137
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:30 ; elapsed = 00:00:33 . Memory (MB): peak = 940.535 ; gain = 683.680
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Writing Synthesis Report
@@ -1087,11 +1087,11 @@ Report Instance Areas:
 |23    |  u_select        |game_select       |    10|
 +------+------------------+------------------+------+
 ---------------------------------------------------------------------------------
-Finished Writing Synthesis Report : Time (s): cpu = 00:00:55 ; elapsed = 00:00:56 . Memory (MB): peak = 975.289 ; gain = 670.137
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:30 ; elapsed = 00:00:33 . Memory (MB): peak = 940.535 ; gain = 683.680
 ---------------------------------------------------------------------------------
 Synthesis finished with 0 errors, 0 critical warnings and 110 warnings.
-Synthesis Optimization Runtime : Time (s): cpu = 00:00:43 ; elapsed = 00:00:49 . Memory (MB): peak = 975.289 ; gain = 324.816
-Synthesis Optimization Complete : Time (s): cpu = 00:00:55 ; elapsed = 00:00:56 . Memory (MB): peak = 975.289 ; gain = 670.137
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:23 ; elapsed = 00:00:29 . Memory (MB): peak = 940.535 ; gain = 337.320
+Synthesis Optimization Complete : Time (s): cpu = 00:00:30 ; elapsed = 00:00:33 . Memory (MB): peak = 940.535 ; gain = 683.680
 INFO: [Project 1-571] Translating synthesized netlist
 INFO: [Netlist 29-17] Analyzing 422 Unisim elements for replacement
 INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
@@ -1104,8 +1104,8 @@ INFO: [Project 1-111] Unisim Transformation Summary:
 INFO: [Common 17-83] Releasing license: Synthesis
 181 Infos, 113 Warnings, 0 Critical Warnings and 0 Errors encountered.
 synth_design completed successfully
-synth_design: Time (s): cpu = 00:00:57 ; elapsed = 00:01:01 . Memory (MB): peak = 975.289 ; gain = 681.664
-INFO: [Common 17-1381] The checkpoint 'C:/Users/sudan/Downloads/final_project/kit/asteroids_student/vivado_proj/asteroids.runs/synth_1/top_basys3.dcp' has been generated.
+synth_design: Time (s): cpu = 00:00:32 ; elapsed = 00:00:36 . Memory (MB): peak = 940.535 ; gain = 695.184
+INFO: [Common 17-1381] The checkpoint 'C:/Users/da949990/fpga_design_5722/asteroids_student/vivado_proj/asteroids.runs/synth_1/top_basys3.dcp' has been generated.
 INFO: [runtcl-4] Executing : report_utilization -file top_basys3_utilization_synth.rpt -pb top_basys3_utilization_synth.pb
-report_utilization: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.045 . Memory (MB): peak = 975.289 ; gain = 0.000
-INFO: [Common 17-206] Exiting Vivado at Thu Nov 19 02:38:05 2026...
+report_utilization: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.022 . Memory (MB): peak = 940.535 ; gain = 0.000
+INFO: [Common 17-206] Exiting Vivado at Thu Nov 19 12:03:15 2026...

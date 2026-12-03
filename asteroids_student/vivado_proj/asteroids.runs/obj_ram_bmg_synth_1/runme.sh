@@ -24,7 +24,7 @@ else
 fi
 export LD_LIBRARY_PATH
 
-HD_PWD='C:/Users/sudan/Downloads/final_project/kit/asteroids_student/vivado_proj/asteroids.runs/obj_ram_bmg_synth_1'
+HD_PWD='C:/Users/da949990/fpga_design_5722/asteroids_student/vivado_proj/asteroids.runs/obj_ram_bmg_synth_1'
 cd "$HD_PWD"
 
 HD_LOG=runme.log

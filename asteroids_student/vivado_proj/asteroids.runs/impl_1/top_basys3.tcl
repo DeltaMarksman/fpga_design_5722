@@ -68,15 +68,15 @@ set rc [catch {
   create_project -in_memory -part xc7a35tcpg236-1
   set_property design_mode GateLvl [current_fileset]
   set_param project.singleFileAddWarning.threshold 0
-  set_property webtalk.parent_dir C:/Users/sudan/Downloads/final_project/kit/asteroids_student/vivado_proj/asteroids.cache/wt [current_project]
-  set_property parent.project_path C:/Users/sudan/Downloads/final_project/kit/asteroids_student/vivado_proj/asteroids.xpr [current_project]
-  set_property ip_output_repo C:/Users/sudan/Downloads/final_project/kit/asteroids_student/vivado_proj/asteroids.cache/ip [current_project]
+  set_property webtalk.parent_dir C:/Users/da949990/fpga_design_5722/asteroids_student/vivado_proj/asteroids.cache/wt [current_project]
+  set_property parent.project_path C:/Users/da949990/fpga_design_5722/asteroids_student/vivado_proj/asteroids.xpr [current_project]
+  set_property ip_output_repo C:/Users/da949990/fpga_design_5722/asteroids_student/vivado_proj/asteroids.cache/ip [current_project]
   set_property ip_cache_permissions {read write} [current_project]
   set_property XPM_LIBRARIES XPM_MEMORY [current_project]
-  add_files -quiet C:/Users/sudan/Downloads/final_project/kit/asteroids_student/vivado_proj/asteroids.runs/synth_1/top_basys3.dcp
-  read_ip -quiet C:/Users/sudan/Downloads/final_project/kit/asteroids_student/vivado_proj/asteroids.srcs/sources_1/ip/game_rom_bmg/game_rom_bmg.xci
-  read_ip -quiet C:/Users/sudan/Downloads/final_project/kit/asteroids_student/vivado_proj/asteroids.srcs/sources_1/ip/obj_ram_bmg/obj_ram_bmg.xci
-  read_xdc C:/Users/sudan/Downloads/final_project/kit/asteroids_student/HDL_Incomplete/basys3.xdc
+  add_files -quiet C:/Users/da949990/fpga_design_5722/asteroids_student/vivado_proj/asteroids.runs/synth_1/top_basys3.dcp
+  read_ip -quiet c:/Users/da949990/fpga_design_5722/asteroids_student/vivado_proj/asteroids.srcs/sources_1/ip/game_rom_bmg/game_rom_bmg.xci
+  read_ip -quiet c:/Users/da949990/fpga_design_5722/asteroids_student/vivado_proj/asteroids.srcs/sources_1/ip/obj_ram_bmg/obj_ram_bmg.xci
+  read_xdc C:/Users/da949990/fpga_design_5722/asteroids_student/HDL_Incomplete/basys3.xdc
   link_design -top top_basys3 -part xc7a35tcpg236-1
   close_msg_db -file init_design.pb
 } RESULT]

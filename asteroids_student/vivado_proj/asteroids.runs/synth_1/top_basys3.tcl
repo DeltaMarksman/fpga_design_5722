@@ -22,39 +22,39 @@ set_param project.singleFileAddWarning.threshold 0
 set_param project.compositeFile.enableAutoGeneration 0
 set_param synth.vivado.isSynthRun true
 set_msg_config -source 4 -id {IP_Flow 19-2162} -severity warning -new_severity info
-set_property webtalk.parent_dir C:/Users/sudan/Downloads/final_project/kit/asteroids_student/vivado_proj/asteroids.cache/wt [current_project]
-set_property parent.project_path C:/Users/sudan/Downloads/final_project/kit/asteroids_student/vivado_proj/asteroids.xpr [current_project]
+set_property webtalk.parent_dir C:/Users/da949990/fpga_design_5722/asteroids_student/vivado_proj/asteroids.cache/wt [current_project]
+set_property parent.project_path C:/Users/da949990/fpga_design_5722/asteroids_student/vivado_proj/asteroids.xpr [current_project]
 set_property XPM_LIBRARIES XPM_MEMORY [current_project]
 set_property default_lib xil_defaultlib [current_project]
 set_property target_language Verilog [current_project]
-set_property ip_output_repo c:/Users/sudan/Downloads/final_project/kit/asteroids_student/vivado_proj/asteroids.cache/ip [current_project]
+set_property ip_output_repo c:/Users/da949990/fpga_design_5722/asteroids_student/vivado_proj/asteroids.cache/ip [current_project]
 set_property ip_cache_permissions {read write} [current_project]
-set_property include_dirs C:/Users/sudan/Downloads/final_project/kit/asteroids_student/HDL_Incomplete [current_fileset]
-add_files C:/Users/sudan/Downloads/final_project/kit/asteroids_student/game_data/game.coe
-read_verilog C:/Users/sudan/Downloads/final_project/kit/asteroids_student/HDL_Incomplete/ge_defs.vh
-set_property is_global_include true [get_files C:/Users/sudan/Downloads/final_project/kit/asteroids_student/HDL_Incomplete/ge_defs.vh]
+set_property include_dirs C:/Users/da949990/fpga_design_5722/asteroids_student/HDL_Incomplete [current_fileset]
+add_files c:/Users/da949990/fpga_design_5722/asteroids_student/game_data/game.coe
+read_verilog C:/Users/da949990/fpga_design_5722/asteroids_student/HDL_Incomplete/ge_defs.vh
+set_property is_global_include true [get_files C:/Users/da949990/fpga_design_5722/asteroids_student/HDL_Incomplete/ge_defs.vh]
 read_verilog -library xil_defaultlib {
-  C:/Users/sudan/Downloads/final_project/kit/asteroids_student/HDL_Incomplete/binary2bcd.v
-  C:/Users/sudan/Downloads/final_project/kit/asteroids_student/HDL_Incomplete/buttons.v
-  C:/Users/sudan/Downloads/final_project/kit/asteroids_student/HDL_Incomplete/game_core.v
-  C:/Users/sudan/Downloads/final_project/kit/asteroids_student/HDL_Incomplete/game_engine.v
-  C:/Users/sudan/Downloads/final_project/kit/asteroids_student/HDL_Incomplete/game_loader.v
-  C:/Users/sudan/Downloads/final_project/kit/asteroids_student/HDL_Incomplete/game_logic.v
-  C:/Users/sudan/Downloads/final_project/kit/asteroids_student/HDL_Incomplete/game_rom.v
-  C:/Users/sudan/Downloads/final_project/kit/asteroids_student/HDL_Incomplete/ge_units.v
-  C:/Users/sudan/Downloads/final_project/kit/asteroids_student/HDL_Incomplete/kbd_state.v
-  C:/Users/sudan/Downloads/final_project/kit/asteroids_student/HDL_Incomplete/obj_ram.v
-  C:/Users/sudan/Downloads/final_project/kit/asteroids_student/HDL_Incomplete/ps2_rx.v
-  C:/Users/sudan/Downloads/final_project/kit/asteroids_student/HDL_Incomplete/sevenseg.v
-  C:/Users/sudan/Downloads/final_project/kit/asteroids_student/HDL_Incomplete/vga_render.v
-  C:/Users/sudan/Downloads/final_project/kit/asteroids_student/HDL_Incomplete/vga_timing.v
-  C:/Users/sudan/Downloads/final_project/kit/asteroids_student/HDL_Incomplete/top_basys3.v
+  C:/Users/da949990/fpga_design_5722/asteroids_student/HDL_Incomplete/binary2bcd.v
+  C:/Users/da949990/fpga_design_5722/asteroids_student/HDL_Incomplete/buttons.v
+  C:/Users/da949990/fpga_design_5722/asteroids_student/HDL_Incomplete/game_core.v
+  C:/Users/da949990/fpga_design_5722/asteroids_student/HDL_Incomplete/game_engine.v
+  C:/Users/da949990/fpga_design_5722/asteroids_student/HDL_Incomplete/game_loader.v
+  C:/Users/da949990/fpga_design_5722/asteroids_student/HDL_Incomplete/game_logic.v
+  C:/Users/da949990/fpga_design_5722/asteroids_student/HDL_Incomplete/game_rom.v
+  C:/Users/da949990/fpga_design_5722/asteroids_student/HDL_Incomplete/ge_units.v
+  C:/Users/da949990/fpga_design_5722/asteroids_student/HDL_Incomplete/kbd_state.v
+  C:/Users/da949990/fpga_design_5722/asteroids_student/HDL_Incomplete/obj_ram.v
+  C:/Users/da949990/fpga_design_5722/asteroids_student/HDL_Incomplete/ps2_rx.v
+  C:/Users/da949990/fpga_design_5722/asteroids_student/HDL_Incomplete/sevenseg.v
+  C:/Users/da949990/fpga_design_5722/asteroids_student/HDL_Incomplete/vga_render.v
+  C:/Users/da949990/fpga_design_5722/asteroids_student/HDL_Incomplete/vga_timing.v
+  C:/Users/da949990/fpga_design_5722/asteroids_student/HDL_Incomplete/top_basys3.v
 }
-read_ip -quiet C:/Users/sudan/Downloads/final_project/kit/asteroids_student/vivado_proj/asteroids.srcs/sources_1/ip/game_rom_bmg/game_rom_bmg.xci
-set_property used_in_implementation false [get_files -all c:/Users/sudan/Downloads/final_project/kit/asteroids_student/vivado_proj/asteroids.srcs/sources_1/ip/game_rom_bmg/game_rom_bmg_ooc.xdc]
+read_ip -quiet c:/Users/da949990/fpga_design_5722/asteroids_student/vivado_proj/asteroids.srcs/sources_1/ip/game_rom_bmg/game_rom_bmg.xci
+set_property used_in_implementation false [get_files -all c:/Users/da949990/fpga_design_5722/asteroids_student/vivado_proj/asteroids.srcs/sources_1/ip/game_rom_bmg/game_rom_bmg_ooc.xdc]
 
-read_ip -quiet C:/Users/sudan/Downloads/final_project/kit/asteroids_student/vivado_proj/asteroids.srcs/sources_1/ip/obj_ram_bmg/obj_ram_bmg.xci
-set_property used_in_implementation false [get_files -all c:/Users/sudan/Downloads/final_project/kit/asteroids_student/vivado_proj/asteroids.srcs/sources_1/ip/obj_ram_bmg/obj_ram_bmg_ooc.xdc]
+read_ip -quiet c:/Users/da949990/fpga_design_5722/asteroids_student/vivado_proj/asteroids.srcs/sources_1/ip/obj_ram_bmg/obj_ram_bmg.xci
+set_property used_in_implementation false [get_files -all c:/Users/da949990/fpga_design_5722/asteroids_student/vivado_proj/asteroids.srcs/sources_1/ip/obj_ram_bmg/obj_ram_bmg_ooc.xdc]
 
 # Mark all dcp files as not used in implementation to prevent them from being
 # stitched into the results of this synthesis run. Any black boxes in the
@@ -64,8 +64,8 @@ set_property used_in_implementation false [get_files -all c:/Users/sudan/Downloa
 foreach dcp [get_files -quiet -all -filter file_type=="Design\ Checkpoint"] {
   set_property used_in_implementation false $dcp
 }
-read_xdc C:/Users/sudan/Downloads/final_project/kit/asteroids_student/HDL_Incomplete/basys3.xdc
-set_property used_in_implementation false [get_files C:/Users/sudan/Downloads/final_project/kit/asteroids_student/HDL_Incomplete/basys3.xdc]
+read_xdc C:/Users/da949990/fpga_design_5722/asteroids_student/HDL_Incomplete/basys3.xdc
+set_property used_in_implementation false [get_files C:/Users/da949990/fpga_design_5722/asteroids_student/HDL_Incomplete/basys3.xdc]
 
 
 synth_design -top top_basys3 -part xc7a35tcpg236-1

@@ -1,4 +1,4 @@
-set_property SRC_FILE_INFO {cfile:C:/Users/sudan/Downloads/final_project/kit/asteroids_student/HDL_Incomplete/basys3.xdc rfile:../../../../HDL_Incomplete/basys3.xdc id:1} [current_design]
+set_property SRC_FILE_INFO {cfile:C:/Users/da949990/fpga_design_5722/asteroids_student/HDL_Incomplete/basys3.xdc rfile:../../../../HDL_Incomplete/basys3.xdc id:1} [current_design]
 set_property src_info {type:XDC file:1 line:5 export:INPUT save:INPUT read:READ} [current_design]
 set_property -dict { PACKAGE_PIN W5  IOSTANDARD LVCMOS33 } [get_ports clk]
 set_property src_info {type:XDC file:1 line:9 export:INPUT save:INPUT read:READ} [current_design]
