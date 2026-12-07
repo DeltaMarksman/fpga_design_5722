@@ -4,7 +4,8 @@
 *Author: ______  ·  Date: ______*
 
 > Draft report in Markdown. Export to PDF for submission (e.g. VS Code
-> "Markdown PDF", or `pandoc REPORT.md -o REPORT.pdf`). Sections marked
+> "Markdown PDF", or `pandoc REPORT.md -o REPORT.pdf`; run it from this
+> folder so the images resolve). Sections marked
 > **[TODO]** need board photos / screenshots taken on the hardware.
 
 ---
@@ -309,11 +310,48 @@ LED 15 then stays dark for btnR/btnD/btnL, and LED 11:10 shows the loaded slot.
 
 - Bitstream: `vivado_proj/asteroids.runs/impl_1/top_basys3.bit`.
 - Timing and utilisation: Sections 3.2–3.4; full reports in `reports/`.
-- **[TODO]** Photos / captures: start screen, play, P1-wins frame, the
-  board-only mode (SW15), keyboard LEDs 0–9, and seven-segment scores.
-- Run-time checks: LED 14 (scanline overflow) and LED 15 (overrun / refused
-  load) stay dark during play. LED 15 lights for btnR/D/L with the
-  single-game ROM, as specified. **[TODO]** confirm on the board.
+
+### 9.1 Game on the VGA monitor
+
+![Asteroids Versus running on the Basys 3, VGA output on a Dell monitor](images/hardware/vga_gameplay.jpg)
+
+*Figure 9.1 – A round in progress, displayed at 640 × 480 @ 60 Hz.*
+
+This photo shows that the main parts of the design work on real hardware:
+
+- **Tasks 1 and 3:** the monitor locks to the picture, and both ships are
+  drawn with their white facing markers. P1 (orange-red) faces east and
+  P2 (light blue) faces west.
+- **Tasks 8 and 9:** the score digits are drawn as seven-segment cells in each
+  player's colour (P1 top-left, P2 top-right). Both scores read `00`.
+- **Lives:** P1 still has its three life squares. P2 shows two, so P2 has
+  already been hit and respawned once. That shows the collision rules
+  (Task 5) and the life counter working.
+- **Tasks 5 and 7:** besides two large rocks, two medium rocks are on screen,
+  so a large rock has already split into two fragments.
+- **Task 6:** the rocks and ships stay in the playfield instead of drifting
+  away, because WRAP brings them back on the opposite side.
+- **Renderer:** the screen shows no tearing or missing objects, so no
+  scanline needed more than the 32 line slots.
+
+### 9.2 Basys 3 board while the game runs
+
+![Basys 3 board running the design: seven-segment scores and status LEDs](images/hardware/board_running.jpg)
+
+*Figure 9.2 – The board during the same session. VGA and the USB keyboard are
+connected at the top, and the DONE LED shows that the FPGA is configured.*
+
+- **Seven-segment display (`sevenseg` + `binary2bcd`, Task 8):** P1's score is
+  on the left two digits and P2's on the right two. They show `00` `00`, which
+  matches the on-screen HUD.
+- **LED 15** (update overrun / refused load) and **LED 14** (scanline
+  overflow) are dark, as required during play. This confirms on the board the
+  update budget (Section 3.2) and the 32-slot renderer limit.
+- **LEDs 0–9** (held keys) are dark because no key was held when the photo was
+  taken.
+
+**[TODO]** Optional further captures: the end-of-round frame, the board-only
+mode (SW15), and keyboard LEDs 0–9 lit while keys are held.
 
 ## 10. Conclusion
 
