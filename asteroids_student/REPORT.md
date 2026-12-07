@@ -1,7 +1,7 @@
 # EEL 5722 Final Project Report
 ## Two-Player Asteroids on a BRAM-Programmable Game Engine (Digilent Basys 3)
 
-*Author: ______  ·  Date: ______*
+*Author: Daniel Vu  ·  Date: 12/6/2026*
 
 > Draft report in Markdown. Export to PDF for submission (e.g. VS Code
 > "Markdown PDF", or `pandoc REPORT.md -o REPORT.pdf`; run it from this
