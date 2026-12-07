@@ -1,0 +1,75 @@
+{
+ "depth": 2048,
+ "games": [
+  {
+   "addr": {
+    "end": 143,
+    "hdr": 4,
+    "inp": 117,
+    "obj": 30,
+    "pal": 14,
+    "rule": 127
+   },
+   "classes": [
+    "SHIP",
+    "SHOT",
+    "ROCK_L",
+    "ROCK_M",
+    "ROCK_S"
+   ],
+   "cycle_bound": 13182,
+   "n_inp": 10,
+   "n_obj": 29,
+   "n_rule": 8,
+   "name": "asteroids",
+   "objects": [
+    "p1_ship",
+    "p2_ship",
+    "p1_shot[0,0]",
+    "p1_shot[1,0]",
+    "p1_shot[2,0]",
+    "p2_shot[0,0]",
+    "p2_shot[1,0]",
+    "p2_shot[2,0]",
+    "big0",
+    "big1",
+    "big2",
+    "mid[0,0]",
+    "mid[1,0]",
+    "mid[2,0]",
+    "mid[3,0]",
+    "mid[4,0]",
+    "mid[5,0]",
+    "small[0,0]",
+    "small[1,0]",
+    "small[2,0]",
+    "small[3,0]",
+    "small[4,0]",
+    "small[5,0]",
+    "small[6,0]",
+    "small[7,0]",
+    "small[8,0]",
+    "small[9,0]",
+    "small[10,0]",
+    "small[11,0]"
+   ],
+   "palette": [
+    "bg",
+    "p1",
+    "p2",
+    "white",
+    "rock_l",
+    "rock_m",
+    "rock_s",
+    "shot1",
+    "shot2"
+   ],
+   "slot": 0,
+   "title": "Asteroids Versus"
+  },
+  null,
+  null,
+  null
+ ],
+ "used": 143
+}

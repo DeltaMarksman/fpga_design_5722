@@ -1,0 +1,562 @@
+addr  word      meaning
+000   80020004  DIR[0] -> asteroids header @0x004
+001   8002008F  DIR[1] -> level1_hard header @0x08F
+002   8002011A  DIR[2] -> level2_expert header @0x11A
+003   800201A5  DIR[3] -> level3_sudden header @0x1A5
+004   A51D0A08  asteroids H0  n_rule=8 n_inp=10 n_obj=29 magic=165
+005   0075001E  asteroids H1  obj_base=30 inp_base=117
+006   000E007F  asteroids H2  rule_base=127 pal_base=14
+007   02800000  asteroids H3  xmin=0 xmax=640
+008   01E00000  asteroids H4  ymin=0 ymax=480
+009   0001003C  asteroids H5  win_score=60 init_score=0 lose_at_zero=1 spin_step=0 spin_max=0
+00A   80A85810  asteroids H6  hud_p1_x=16 hud_p2_x=534 hud_y=10 hud_en=1
+00B   00010003  asteroids H7  collider_mask=3 controlled_mask=1
+00C   001C0303  asteroids H8  init_lives=3 mark_color=3 wave_watch=28
+00D   00000004  asteroids H9  wave_reload=4
+00E   00000001  asteroids PAL[0] bg #001
+00F   00000F64  asteroids PAL[1] p1 #F64
+010   000004CF  asteroids PAL[2] p2 #4CF
+011   00000FFF  asteroids PAL[3] white #FFF
+012   00000A97  asteroids PAL[4] rock_l #A97
+013   00000986  asteroids PAL[5] rock_m #986
+014   00000875  asteroids PAL[6] rock_s #875
+015   00000FDA  asteroids PAL[7] shot1 #FDA
+016   00000AEF  asteroids PAL[8] shot2 #AEF
+017   00000000  asteroids PAL[9] - #000
+018   00000000  asteroids PAL[10] - #000
+019   00000000  asteroids PAL[11] - #000
+01A   00000000  asteroids PAL[12] - #000
+01B   00000000  asteroids PAL[13] - #000
+01C   00000000  asteroids PAL[14] - #000
+01D   00000000  asteroids PAL[15] - #000
+01E   038748C8  asteroids OBJ[0].W0 p1_ship          x=200 y=233 w=14
+01F   4040000E  asteroids OBJ[0].W1 p1_ship          h=14 vx=0 vy=0 color=1 class=0 owner=1
+020   0013C01D  asteroids OBJ[0].W2 p1_ship          enabled=1 bmode=2 tmode=3 dir=0 hp=0 timer=60 mark=1 cool=0
+021   038749AA  asteroids OBJ[1].W0 p2_ship          x=426 y=233 w=14
+022   8080000E  asteroids OBJ[1].W1 p2_ship          h=14 vx=0 vy=0 color=2 class=0 owner=2
+023   0013C09D  asteroids OBJ[1].W2 p2_ship          enabled=1 bmode=2 tmode=3 dir=4 hp=0 timer=60 mark=1 cool=0
+024   01000000  asteroids OBJ[2].W0 p1_shot[0,0]     x=0 y=0 w=4
+025   45C01804  asteroids OBJ[2].W1 p1_shot[0,0]     h=4 vx=6 vy=0 color=7 class=1 owner=1
+026   0002D014  asteroids OBJ[2].W2 p1_shot[0,0]     enabled=0 bmode=2 tmode=2 dir=0 hp=0 timer=45 mark=0 cool=0
+027   01000000  asteroids OBJ[3].W0 p1_shot[1,0]     x=0 y=0 w=4
+028   45C01804  asteroids OBJ[3].W1 p1_shot[1,0]     h=4 vx=6 vy=0 color=7 class=1 owner=1
+029   0002D014  asteroids OBJ[3].W2 p1_shot[1,0]     enabled=0 bmode=2 tmode=2 dir=0 hp=0 timer=45 mark=0 cool=0
+02A   01000000  asteroids OBJ[4].W0 p1_shot[2,0]     x=0 y=0 w=4
+02B   45C01804  asteroids OBJ[4].W1 p1_shot[2,0]     h=4 vx=6 vy=0 color=7 class=1 owner=1
+02C   0002D014  asteroids OBJ[4].W2 p1_shot[2,0]     enabled=0 bmode=2 tmode=2 dir=0 hp=0 timer=45 mark=0 cool=0
+02D   01000000  asteroids OBJ[5].W0 p2_shot[0,0]     x=0 y=0 w=4
+02E   86001804  asteroids OBJ[5].W1 p2_shot[0,0]     h=4 vx=6 vy=0 color=8 class=1 owner=2
+02F   0002D014  asteroids OBJ[5].W2 p2_shot[0,0]     enabled=0 bmode=2 tmode=2 dir=0 hp=0 timer=45 mark=0 cool=0
+030   01000000  asteroids OBJ[6].W0 p2_shot[1,0]     x=0 y=0 w=4
+031   86001804  asteroids OBJ[6].W1 p2_shot[1,0]     h=4 vx=6 vy=0 color=8 class=1 owner=2
+032   0002D014  asteroids OBJ[6].W2 p2_shot[1,0]     enabled=0 bmode=2 tmode=2 dir=0 hp=0 timer=45 mark=0 cool=0
+033   01000000  asteroids OBJ[7].W0 p2_shot[2,0]     x=0 y=0 w=4
+034   86001804  asteroids OBJ[7].W1 p2_shot[2,0]     h=4 vx=6 vy=0 color=8 class=1 owner=2
+035   0002D014  asteroids OBJ[7].W2 p2_shot[2,0]     enabled=0 bmode=2 tmode=2 dir=0 hp=0 timer=45 mark=0 cool=0
+036   08014028  asteroids OBJ[8].W0 big0             x=40 y=40 w=32
+037   09010820  asteroids OBJ[8].W1 big0             h=32 vx=2 vy=1 color=4 class=2 owner=0
+038   00000005  asteroids OBJ[8].W2 big0             enabled=1 bmode=2 tmode=0 dir=0 hp=0 timer=0 mark=0 cool=0
+039   0801E230  asteroids OBJ[9].W0 big1             x=560 y=60 w=32
+03A   0902FC20  asteroids OBJ[9].W1 big1             h=32 vx=-1 vy=2 color=4 class=2 owner=0
+03B   00000005  asteroids OBJ[9].W2 big1             enabled=1 bmode=2 tmode=0 dir=0 hp=0 timer=0 mark=0 cool=0
+03C   080C812C  asteroids OBJ[10].W0 big2             x=300 y=400 w=32
+03D   093E0420  asteroids OBJ[10].W1 big2             h=32 vx=1 vy=-2 color=4 class=2 owner=0
+03E   00000005  asteroids OBJ[10].W2 big2             enabled=1 bmode=2 tmode=0 dir=0 hp=0 timer=0 mark=0 cool=0
+03F   04000000  asteroids OBJ[11].W0 mid[0,0]         x=0 y=0 w=16
+040   0D400410  asteroids OBJ[11].W1 mid[0,0]         h=16 vx=1 vy=0 color=5 class=3 owner=0
+041   00000004  asteroids OBJ[11].W2 mid[0,0]         enabled=0 bmode=2 tmode=0 dir=0 hp=0 timer=0 mark=0 cool=0
+042   04000000  asteroids OBJ[12].W0 mid[1,0]         x=0 y=0 w=16
+043   0D400410  asteroids OBJ[12].W1 mid[1,0]         h=16 vx=1 vy=0 color=5 class=3 owner=0
+044   00000004  asteroids OBJ[12].W2 mid[1,0]         enabled=0 bmode=2 tmode=0 dir=0 hp=0 timer=0 mark=0 cool=0
+045   04000000  asteroids OBJ[13].W0 mid[2,0]         x=0 y=0 w=16
+046   0D400410  asteroids OBJ[13].W1 mid[2,0]         h=16 vx=1 vy=0 color=5 class=3 owner=0
+047   00000004  asteroids OBJ[13].W2 mid[2,0]         enabled=0 bmode=2 tmode=0 dir=0 hp=0 timer=0 mark=0 cool=0
+048   04000000  asteroids OBJ[14].W0 mid[3,0]         x=0 y=0 w=16
+049   0D400410  asteroids OBJ[14].W1 mid[3,0]         h=16 vx=1 vy=0 color=5 class=3 owner=0
+04A   00000004  asteroids OBJ[14].W2 mid[3,0]         enabled=0 bmode=2 tmode=0 dir=0 hp=0 timer=0 mark=0 cool=0
+04B   04000000  asteroids OBJ[15].W0 mid[4,0]         x=0 y=0 w=16
+04C   0D400410  asteroids OBJ[15].W1 mid[4,0]         h=16 vx=1 vy=0 color=5 class=3 owner=0
+04D   00000004  asteroids OBJ[15].W2 mid[4,0]         enabled=0 bmode=2 tmode=0 dir=0 hp=0 timer=0 mark=0 cool=0
+04E   04000000  asteroids OBJ[16].W0 mid[5,0]         x=0 y=0 w=16
+04F   0D400410  asteroids OBJ[16].W1 mid[5,0]         h=16 vx=1 vy=0 color=5 class=3 owner=0
+050   00000004  asteroids OBJ[16].W2 mid[5,0]         enabled=0 bmode=2 tmode=0 dir=0 hp=0 timer=0 mark=0 cool=0
+051   02000000  asteroids OBJ[17].W0 small[0,0]       x=0 y=0 w=8
+052   11800408  asteroids OBJ[17].W1 small[0,0]       h=8 vx=1 vy=0 color=6 class=4 owner=0
+053   00000004  asteroids OBJ[17].W2 small[0,0]       enabled=0 bmode=2 tmode=0 dir=0 hp=0 timer=0 mark=0 cool=0
+054   02000000  asteroids OBJ[18].W0 small[1,0]       x=0 y=0 w=8
+055   11800408  asteroids OBJ[18].W1 small[1,0]       h=8 vx=1 vy=0 color=6 class=4 owner=0
+056   00000004  asteroids OBJ[18].W2 small[1,0]       enabled=0 bmode=2 tmode=0 dir=0 hp=0 timer=0 mark=0 cool=0
+057   02000000  asteroids OBJ[19].W0 small[2,0]       x=0 y=0 w=8
+058   11800408  asteroids OBJ[19].W1 small[2,0]       h=8 vx=1 vy=0 color=6 class=4 owner=0
+059   00000004  asteroids OBJ[19].W2 small[2,0]       enabled=0 bmode=2 tmode=0 dir=0 hp=0 timer=0 mark=0 cool=0
+05A   02000000  asteroids OBJ[20].W0 small[3,0]       x=0 y=0 w=8
+05B   11800408  asteroids OBJ[20].W1 small[3,0]       h=8 vx=1 vy=0 color=6 class=4 owner=0
+05C   00000004  asteroids OBJ[20].W2 small[3,0]       enabled=0 bmode=2 tmode=0 dir=0 hp=0 timer=0 mark=0 cool=0
+05D   02000000  asteroids OBJ[21].W0 small[4,0]       x=0 y=0 w=8
+05E   11800408  asteroids OBJ[21].W1 small[4,0]       h=8 vx=1 vy=0 color=6 class=4 owner=0
+05F   00000004  asteroids OBJ[21].W2 small[4,0]       enabled=0 bmode=2 tmode=0 dir=0 hp=0 timer=0 mark=0 cool=0
+060   02000000  asteroids OBJ[22].W0 small[5,0]       x=0 y=0 w=8
+061   11800408  asteroids OBJ[22].W1 small[5,0]       h=8 vx=1 vy=0 color=6 class=4 owner=0
+062   00000004  asteroids OBJ[22].W2 small[5,0]       enabled=0 bmode=2 tmode=0 dir=0 hp=0 timer=0 mark=0 cool=0
+063   02000000  asteroids OBJ[23].W0 small[6,0]       x=0 y=0 w=8
+064   11800408  asteroids OBJ[23].W1 small[6,0]       h=8 vx=1 vy=0 color=6 class=4 owner=0
+065   00000004  asteroids OBJ[23].W2 small[6,0]       enabled=0 bmode=2 tmode=0 dir=0 hp=0 timer=0 mark=0 cool=0
+066   02000000  asteroids OBJ[24].W0 small[7,0]       x=0 y=0 w=8
+067   11800408  asteroids OBJ[24].W1 small[7,0]       h=8 vx=1 vy=0 color=6 class=4 owner=0
+068   00000004  asteroids OBJ[24].W2 small[7,0]       enabled=0 bmode=2 tmode=0 dir=0 hp=0 timer=0 mark=0 cool=0
+069   02000000  asteroids OBJ[25].W0 small[8,0]       x=0 y=0 w=8
+06A   11800408  asteroids OBJ[25].W1 small[8,0]       h=8 vx=1 vy=0 color=6 class=4 owner=0
+06B   00000004  asteroids OBJ[25].W2 small[8,0]       enabled=0 bmode=2 tmode=0 dir=0 hp=0 timer=0 mark=0 cool=0
+06C   02000000  asteroids OBJ[26].W0 small[9,0]       x=0 y=0 w=8
+06D   11800408  asteroids OBJ[26].W1 small[9,0]       h=8 vx=1 vy=0 color=6 class=4 owner=0
+06E   00000004  asteroids OBJ[26].W2 small[9,0]       enabled=0 bmode=2 tmode=0 dir=0 hp=0 timer=0 mark=0 cool=0
+06F   02000000  asteroids OBJ[27].W0 small[10,0]      x=0 y=0 w=8
+070   11800408  asteroids OBJ[27].W1 small[10,0]      h=8 vx=1 vy=0 color=6 class=4 owner=0
+071   00000004  asteroids OBJ[27].W2 small[10,0]      enabled=0 bmode=2 tmode=0 dir=0 hp=0 timer=0 mark=0 cool=0
+072   02000000  asteroids OBJ[28].W0 small[11,0]      x=0 y=0 w=8
+073   11800408  asteroids OBJ[28].W1 small[11,0]      h=8 vx=1 vy=0 color=6 class=4 owner=0
+074   00000004  asteroids OBJ[28].W2 small[11,0]      enabled=0 bmode=2 tmode=0 dir=0 hp=0 timer=0 mark=0 cool=0
+075   10100037  asteroids INP[0] P1_UP HELD -> class SHIP owner P1: MOVE UP speed 3 set_facing
+076   11100036  asteroids INP[1] P1_DOWN HELD -> class SHIP owner P1: MOVE DOWN speed 3 set_facing
+077   12100035  asteroids INP[2] P1_LEFT HELD -> class SHIP owner P1: MOVE LEFT speed 3 set_facing
+078   13100034  asteroids INP[3] P1_RIGHT HELD -> class SHIP owner P1: MOVE RIGHT speed 3 set_facing
+079   24500801  asteroids INP[4] P1_ACT PRESSED -> class SHIP owner P1: SPAWN SHOT cooldown 8
+07A   15200037  asteroids INP[5] P2_UP HELD -> class SHIP owner P2: MOVE UP speed 3 set_facing
+07B   16200036  asteroids INP[6] P2_DOWN HELD -> class SHIP owner P2: MOVE DOWN speed 3 set_facing
+07C   17200035  asteroids INP[7] P2_LEFT HELD -> class SHIP owner P2: MOVE LEFT speed 3 set_facing
+07D   18200034  asteroids INP[8] P2_RIGHT HELD -> class SHIP owner P2: MOVE RIGHT speed 3 set_facing
+07E   29600801  asteroids INP[9] P2_ACT PRESSED -> class SHIP owner P2: SPAWN SHOT cooldown 8
+07F   01200000  asteroids RULE[0].W0 COLLIDE self=SHOT other=ROCK_L owner_rel=ANY
+080   03221100  asteroids RULE[0].W1 score[SELF_OWNER]+1 self:DESTROY other:SPLIT(ROCK_M)
+081   01300000  asteroids RULE[1].W0 COLLIDE self=SHOT other=ROCK_M owner_rel=ANY
+082   04222100  asteroids RULE[1].W1 score[SELF_OWNER]+2 self:DESTROY other:SPLIT(ROCK_S)
+083   01400000  asteroids RULE[2].W0 COLLIDE self=SHOT other=ROCK_S owner_rel=ANY
+084   00123100  asteroids RULE[2].W1 score[SELF_OWNER]+3 self:DESTROY other:DESTROY
+085   00120000  asteroids RULE[3].W0 COLLIDE self=SHIP other=SHOT owner_rel=DIFFERENT
+086   00105200  asteroids RULE[3].W1 score[OTHER_OWNER]+5 other:DESTROY
+087   00120000  asteroids RULE[4].W0 COLLIDE self=SHIP other=SHOT owner_rel=DIFFERENT
+088   0003F120  asteroids RULE[4].W1 lives[SELF_OWNER]-1 self:RESPAWN
+089   00200000  asteroids RULE[5].W0 COLLIDE self=SHIP other=ROCK_L owner_rel=ANY
+08A   0323F120  asteroids RULE[5].W1 lives[SELF_OWNER]-1 self:RESPAWN other:SPLIT(ROCK_M)
+08B   00300000  asteroids RULE[6].W0 COLLIDE self=SHIP other=ROCK_M owner_rel=ANY
+08C   0423F120  asteroids RULE[6].W1 lives[SELF_OWNER]-1 self:RESPAWN other:SPLIT(ROCK_S)
+08D   00400000  asteroids RULE[7].W0 COLLIDE self=SHIP other=ROCK_S owner_rel=ANY
+08E   0013F120  asteroids RULE[7].W1 lives[SELF_OWNER]-1 self:RESPAWN other:DESTROY
+08F   A51D0A08  level1_hard H0  n_rule=8 n_inp=10 n_obj=29 magic=165
+090   010000A9  level1_hard H1  obj_base=169 inp_base=256
+091   0099010A  level1_hard H2  rule_base=266 pal_base=153
+092   02800000  level1_hard H3  xmin=0 xmax=640
+093   01E00000  level1_hard H4  ymin=0 ymax=480
+094   0001003C  level1_hard H5  win_score=60 init_score=0 lose_at_zero=1 spin_step=0 spin_max=0
+095   80A85810  level1_hard H6  hud_p1_x=16 hud_p2_x=534 hud_y=10 hud_en=1
+096   00010003  level1_hard H7  collider_mask=3 controlled_mask=1
+097   001C0303  level1_hard H8  init_lives=3 mark_color=3 wave_watch=28
+098   00000004  level1_hard H9  wave_reload=4
+099   00000001  level1_hard PAL[0] bg #001
+09A   00000F64  level1_hard PAL[1] p1 #F64
+09B   000004CF  level1_hard PAL[2] p2 #4CF
+09C   00000FFF  level1_hard PAL[3] white #FFF
+09D   00000A97  level1_hard PAL[4] rock_l #A97
+09E   00000986  level1_hard PAL[5] rock_m #986
+09F   00000875  level1_hard PAL[6] rock_s #875
+0A0   00000FDA  level1_hard PAL[7] shot1 #FDA
+0A1   00000AEF  level1_hard PAL[8] shot2 #AEF
+0A2   00000000  level1_hard PAL[9] - #000
+0A3   00000000  level1_hard PAL[10] - #000
+0A4   00000000  level1_hard PAL[11] - #000
+0A5   00000000  level1_hard PAL[12] - #000
+0A6   00000000  level1_hard PAL[13] - #000
+0A7   00000000  level1_hard PAL[14] - #000
+0A8   00000000  level1_hard PAL[15] - #000
+0A9   038748C8  level1_hard OBJ[0].W0 p1_ship          x=200 y=233 w=14
+0AA   4040000E  level1_hard OBJ[0].W1 p1_ship          h=14 vx=0 vy=0 color=1 class=0 owner=1
+0AB   0013C01D  level1_hard OBJ[0].W2 p1_ship          enabled=1 bmode=2 tmode=3 dir=0 hp=0 timer=60 mark=1 cool=0
+0AC   038749AA  level1_hard OBJ[1].W0 p2_ship          x=426 y=233 w=14
+0AD   8080000E  level1_hard OBJ[1].W1 p2_ship          h=14 vx=0 vy=0 color=2 class=0 owner=2
+0AE   0013C09D  level1_hard OBJ[1].W2 p2_ship          enabled=1 bmode=2 tmode=3 dir=4 hp=0 timer=60 mark=1 cool=0
+0AF   01000000  level1_hard OBJ[2].W0 p1_shot[0,0]     x=0 y=0 w=4
+0B0   45C01804  level1_hard OBJ[2].W1 p1_shot[0,0]     h=4 vx=6 vy=0 color=7 class=1 owner=1
+0B1   00023014  level1_hard OBJ[2].W2 p1_shot[0,0]     enabled=0 bmode=2 tmode=2 dir=0 hp=0 timer=35 mark=0 cool=0
+0B2   01000000  level1_hard OBJ[3].W0 p1_shot[1,0]     x=0 y=0 w=4
+0B3   45C01804  level1_hard OBJ[3].W1 p1_shot[1,0]     h=4 vx=6 vy=0 color=7 class=1 owner=1
+0B4   00023014  level1_hard OBJ[3].W2 p1_shot[1,0]     enabled=0 bmode=2 tmode=2 dir=0 hp=0 timer=35 mark=0 cool=0
+0B5   01000000  level1_hard OBJ[4].W0 p1_shot[2,0]     x=0 y=0 w=4
+0B6   45C01804  level1_hard OBJ[4].W1 p1_shot[2,0]     h=4 vx=6 vy=0 color=7 class=1 owner=1
+0B7   00023014  level1_hard OBJ[4].W2 p1_shot[2,0]     enabled=0 bmode=2 tmode=2 dir=0 hp=0 timer=35 mark=0 cool=0
+0B8   01000000  level1_hard OBJ[5].W0 p2_shot[0,0]     x=0 y=0 w=4
+0B9   86001804  level1_hard OBJ[5].W1 p2_shot[0,0]     h=4 vx=6 vy=0 color=8 class=1 owner=2
+0BA   00023014  level1_hard OBJ[5].W2 p2_shot[0,0]     enabled=0 bmode=2 tmode=2 dir=0 hp=0 timer=35 mark=0 cool=0
+0BB   01000000  level1_hard OBJ[6].W0 p2_shot[1,0]     x=0 y=0 w=4
+0BC   86001804  level1_hard OBJ[6].W1 p2_shot[1,0]     h=4 vx=6 vy=0 color=8 class=1 owner=2
+0BD   00023014  level1_hard OBJ[6].W2 p2_shot[1,0]     enabled=0 bmode=2 tmode=2 dir=0 hp=0 timer=35 mark=0 cool=0
+0BE   01000000  level1_hard OBJ[7].W0 p2_shot[2,0]     x=0 y=0 w=4
+0BF   86001804  level1_hard OBJ[7].W1 p2_shot[2,0]     h=4 vx=6 vy=0 color=8 class=1 owner=2
+0C0   00023014  level1_hard OBJ[7].W2 p2_shot[2,0]     enabled=0 bmode=2 tmode=2 dir=0 hp=0 timer=35 mark=0 cool=0
+0C1   08014028  level1_hard OBJ[8].W0 big0             x=40 y=40 w=32
+0C2   09021020  level1_hard OBJ[8].W1 big0             h=32 vx=4 vy=2 color=4 class=2 owner=0
+0C3   00000005  level1_hard OBJ[8].W2 big0             enabled=1 bmode=2 tmode=0 dir=0 hp=0 timer=0 mark=0 cool=0
+0C4   0801E230  level1_hard OBJ[9].W0 big1             x=560 y=60 w=32
+0C5   0904F820  level1_hard OBJ[9].W1 big1             h=32 vx=-2 vy=4 color=4 class=2 owner=0
+0C6   00000005  level1_hard OBJ[9].W2 big1             enabled=1 bmode=2 tmode=0 dir=0 hp=0 timer=0 mark=0 cool=0
+0C7   080C812C  level1_hard OBJ[10].W0 big2             x=300 y=400 w=32
+0C8   093C0820  level1_hard OBJ[10].W1 big2             h=32 vx=2 vy=-4 color=4 class=2 owner=0
+0C9   00000005  level1_hard OBJ[10].W2 big2             enabled=1 bmode=2 tmode=0 dir=0 hp=0 timer=0 mark=0 cool=0
+0CA   04000000  level1_hard OBJ[11].W0 mid[0,0]         x=0 y=0 w=16
+0CB   0D400410  level1_hard OBJ[11].W1 mid[0,0]         h=16 vx=1 vy=0 color=5 class=3 owner=0
+0CC   00000004  level1_hard OBJ[11].W2 mid[0,0]         enabled=0 bmode=2 tmode=0 dir=0 hp=0 timer=0 mark=0 cool=0
+0CD   04000000  level1_hard OBJ[12].W0 mid[1,0]         x=0 y=0 w=16
+0CE   0D400410  level1_hard OBJ[12].W1 mid[1,0]         h=16 vx=1 vy=0 color=5 class=3 owner=0
+0CF   00000004  level1_hard OBJ[12].W2 mid[1,0]         enabled=0 bmode=2 tmode=0 dir=0 hp=0 timer=0 mark=0 cool=0
+0D0   04000000  level1_hard OBJ[13].W0 mid[2,0]         x=0 y=0 w=16
+0D1   0D400410  level1_hard OBJ[13].W1 mid[2,0]         h=16 vx=1 vy=0 color=5 class=3 owner=0
+0D2   00000004  level1_hard OBJ[13].W2 mid[2,0]         enabled=0 bmode=2 tmode=0 dir=0 hp=0 timer=0 mark=0 cool=0
+0D3   04000000  level1_hard OBJ[14].W0 mid[3,0]         x=0 y=0 w=16
+0D4   0D400410  level1_hard OBJ[14].W1 mid[3,0]         h=16 vx=1 vy=0 color=5 class=3 owner=0
+0D5   00000004  level1_hard OBJ[14].W2 mid[3,0]         enabled=0 bmode=2 tmode=0 dir=0 hp=0 timer=0 mark=0 cool=0
+0D6   04000000  level1_hard OBJ[15].W0 mid[4,0]         x=0 y=0 w=16
+0D7   0D400410  level1_hard OBJ[15].W1 mid[4,0]         h=16 vx=1 vy=0 color=5 class=3 owner=0
+0D8   00000004  level1_hard OBJ[15].W2 mid[4,0]         enabled=0 bmode=2 tmode=0 dir=0 hp=0 timer=0 mark=0 cool=0
+0D9   04000000  level1_hard OBJ[16].W0 mid[5,0]         x=0 y=0 w=16
+0DA   0D400410  level1_hard OBJ[16].W1 mid[5,0]         h=16 vx=1 vy=0 color=5 class=3 owner=0
+0DB   00000004  level1_hard OBJ[16].W2 mid[5,0]         enabled=0 bmode=2 tmode=0 dir=0 hp=0 timer=0 mark=0 cool=0
+0DC   02000000  level1_hard OBJ[17].W0 small[0,0]       x=0 y=0 w=8
+0DD   11800408  level1_hard OBJ[17].W1 small[0,0]       h=8 vx=1 vy=0 color=6 class=4 owner=0
+0DE   00000004  level1_hard OBJ[17].W2 small[0,0]       enabled=0 bmode=2 tmode=0 dir=0 hp=0 timer=0 mark=0 cool=0
+0DF   02000000  level1_hard OBJ[18].W0 small[1,0]       x=0 y=0 w=8
+0E0   11800408  level1_hard OBJ[18].W1 small[1,0]       h=8 vx=1 vy=0 color=6 class=4 owner=0
+0E1   00000004  level1_hard OBJ[18].W2 small[1,0]       enabled=0 bmode=2 tmode=0 dir=0 hp=0 timer=0 mark=0 cool=0
+0E2   02000000  level1_hard OBJ[19].W0 small[2,0]       x=0 y=0 w=8
+0E3   11800408  level1_hard OBJ[19].W1 small[2,0]       h=8 vx=1 vy=0 color=6 class=4 owner=0
+0E4   00000004  level1_hard OBJ[19].W2 small[2,0]       enabled=0 bmode=2 tmode=0 dir=0 hp=0 timer=0 mark=0 cool=0
+0E5   02000000  level1_hard OBJ[20].W0 small[3,0]       x=0 y=0 w=8
+0E6   11800408  level1_hard OBJ[20].W1 small[3,0]       h=8 vx=1 vy=0 color=6 class=4 owner=0
+0E7   00000004  level1_hard OBJ[20].W2 small[3,0]       enabled=0 bmode=2 tmode=0 dir=0 hp=0 timer=0 mark=0 cool=0
+0E8   02000000  level1_hard OBJ[21].W0 small[4,0]       x=0 y=0 w=8
+0E9   11800408  level1_hard OBJ[21].W1 small[4,0]       h=8 vx=1 vy=0 color=6 class=4 owner=0
+0EA   00000004  level1_hard OBJ[21].W2 small[4,0]       enabled=0 bmode=2 tmode=0 dir=0 hp=0 timer=0 mark=0 cool=0
+0EB   02000000  level1_hard OBJ[22].W0 small[5,0]       x=0 y=0 w=8
+0EC   11800408  level1_hard OBJ[22].W1 small[5,0]       h=8 vx=1 vy=0 color=6 class=4 owner=0
+0ED   00000004  level1_hard OBJ[22].W2 small[5,0]       enabled=0 bmode=2 tmode=0 dir=0 hp=0 timer=0 mark=0 cool=0
+0EE   02000000  level1_hard OBJ[23].W0 small[6,0]       x=0 y=0 w=8
+0EF   11800408  level1_hard OBJ[23].W1 small[6,0]       h=8 vx=1 vy=0 color=6 class=4 owner=0
+0F0   00000004  level1_hard OBJ[23].W2 small[6,0]       enabled=0 bmode=2 tmode=0 dir=0 hp=0 timer=0 mark=0 cool=0
+0F1   02000000  level1_hard OBJ[24].W0 small[7,0]       x=0 y=0 w=8
+0F2   11800408  level1_hard OBJ[24].W1 small[7,0]       h=8 vx=1 vy=0 color=6 class=4 owner=0
+0F3   00000004  level1_hard OBJ[24].W2 small[7,0]       enabled=0 bmode=2 tmode=0 dir=0 hp=0 timer=0 mark=0 cool=0
+0F4   02000000  level1_hard OBJ[25].W0 small[8,0]       x=0 y=0 w=8
+0F5   11800408  level1_hard OBJ[25].W1 small[8,0]       h=8 vx=1 vy=0 color=6 class=4 owner=0
+0F6   00000004  level1_hard OBJ[25].W2 small[8,0]       enabled=0 bmode=2 tmode=0 dir=0 hp=0 timer=0 mark=0 cool=0
+0F7   02000000  level1_hard OBJ[26].W0 small[9,0]       x=0 y=0 w=8
+0F8   11800408  level1_hard OBJ[26].W1 small[9,0]       h=8 vx=1 vy=0 color=6 class=4 owner=0
+0F9   00000004  level1_hard OBJ[26].W2 small[9,0]       enabled=0 bmode=2 tmode=0 dir=0 hp=0 timer=0 mark=0 cool=0
+0FA   02000000  level1_hard OBJ[27].W0 small[10,0]      x=0 y=0 w=8
+0FB   11800408  level1_hard OBJ[27].W1 small[10,0]      h=8 vx=1 vy=0 color=6 class=4 owner=0
+0FC   00000004  level1_hard OBJ[27].W2 small[10,0]      enabled=0 bmode=2 tmode=0 dir=0 hp=0 timer=0 mark=0 cool=0
+0FD   02000000  level1_hard OBJ[28].W0 small[11,0]      x=0 y=0 w=8
+0FE   11800408  level1_hard OBJ[28].W1 small[11,0]      h=8 vx=1 vy=0 color=6 class=4 owner=0
+0FF   00000004  level1_hard OBJ[28].W2 small[11,0]      enabled=0 bmode=2 tmode=0 dir=0 hp=0 timer=0 mark=0 cool=0
+100   10100037  level1_hard INP[0] P1_UP HELD -> class SHIP owner P1: MOVE UP speed 3 set_facing
+101   11100036  level1_hard INP[1] P1_DOWN HELD -> class SHIP owner P1: MOVE DOWN speed 3 set_facing
+102   12100035  level1_hard INP[2] P1_LEFT HELD -> class SHIP owner P1: MOVE LEFT speed 3 set_facing
+103   13100034  level1_hard INP[3] P1_RIGHT HELD -> class SHIP owner P1: MOVE RIGHT speed 3 set_facing
+104   24500C01  level1_hard INP[4] P1_ACT PRESSED -> class SHIP owner P1: SPAWN SHOT cooldown 12
+105   15200037  level1_hard INP[5] P2_UP HELD -> class SHIP owner P2: MOVE UP speed 3 set_facing
+106   16200036  level1_hard INP[6] P2_DOWN HELD -> class SHIP owner P2: MOVE DOWN speed 3 set_facing
+107   17200035  level1_hard INP[7] P2_LEFT HELD -> class SHIP owner P2: MOVE LEFT speed 3 set_facing
+108   18200034  level1_hard INP[8] P2_RIGHT HELD -> class SHIP owner P2: MOVE RIGHT speed 3 set_facing
+109   29600C01  level1_hard INP[9] P2_ACT PRESSED -> class SHIP owner P2: SPAWN SHOT cooldown 12
+10A   01200000  level1_hard RULE[0].W0 COLLIDE self=SHOT other=ROCK_L owner_rel=ANY
+10B   03221100  level1_hard RULE[0].W1 score[SELF_OWNER]+1 self:DESTROY other:SPLIT(ROCK_M)
+10C   01300000  level1_hard RULE[1].W0 COLLIDE self=SHOT other=ROCK_M owner_rel=ANY
+10D   04222100  level1_hard RULE[1].W1 score[SELF_OWNER]+2 self:DESTROY other:SPLIT(ROCK_S)
+10E   01400000  level1_hard RULE[2].W0 COLLIDE self=SHOT other=ROCK_S owner_rel=ANY
+10F   00123100  level1_hard RULE[2].W1 score[SELF_OWNER]+3 self:DESTROY other:DESTROY
+110   00120000  level1_hard RULE[3].W0 COLLIDE self=SHIP other=SHOT owner_rel=DIFFERENT
+111   00105200  level1_hard RULE[3].W1 score[OTHER_OWNER]+5 other:DESTROY
+112   00120000  level1_hard RULE[4].W0 COLLIDE self=SHIP other=SHOT owner_rel=DIFFERENT
+113   0003F120  level1_hard RULE[4].W1 lives[SELF_OWNER]-1 self:RESPAWN
+114   00200000  level1_hard RULE[5].W0 COLLIDE self=SHIP other=ROCK_L owner_rel=ANY
+115   0323F120  level1_hard RULE[5].W1 lives[SELF_OWNER]-1 self:RESPAWN other:SPLIT(ROCK_M)
+116   00300000  level1_hard RULE[6].W0 COLLIDE self=SHIP other=ROCK_M owner_rel=ANY
+117   0423F120  level1_hard RULE[6].W1 lives[SELF_OWNER]-1 self:RESPAWN other:SPLIT(ROCK_S)
+118   00400000  level1_hard RULE[7].W0 COLLIDE self=SHIP other=ROCK_S owner_rel=ANY
+119   0013F120  level1_hard RULE[7].W1 lives[SELF_OWNER]-1 self:RESPAWN other:DESTROY
+11A   A51D0A08  level2_expert H0  n_rule=8 n_inp=10 n_obj=29 magic=165
+11B   018B0134  level2_expert H1  obj_base=308 inp_base=395
+11C   01240195  level2_expert H2  rule_base=405 pal_base=292
+11D   02800000  level2_expert H3  xmin=0 xmax=640
+11E   01E00000  level2_expert H4  ymin=0 ymax=480
+11F   0001003C  level2_expert H5  win_score=60 init_score=0 lose_at_zero=1 spin_step=0 spin_max=0
+120   80A85810  level2_expert H6  hud_p1_x=16 hud_p2_x=534 hud_y=10 hud_en=1
+121   00010003  level2_expert H7  collider_mask=3 controlled_mask=1
+122   001C0302  level2_expert H8  init_lives=2 mark_color=3 wave_watch=28
+123   00000004  level2_expert H9  wave_reload=4
+124   00000001  level2_expert PAL[0] bg #001
+125   00000F64  level2_expert PAL[1] p1 #F64
+126   000004CF  level2_expert PAL[2] p2 #4CF
+127   00000FFF  level2_expert PAL[3] white #FFF
+128   00000A97  level2_expert PAL[4] rock_l #A97
+129   00000986  level2_expert PAL[5] rock_m #986
+12A   00000875  level2_expert PAL[6] rock_s #875
+12B   00000FDA  level2_expert PAL[7] shot1 #FDA
+12C   00000AEF  level2_expert PAL[8] shot2 #AEF
+12D   00000000  level2_expert PAL[9] - #000
+12E   00000000  level2_expert PAL[10] - #000
+12F   00000000  level2_expert PAL[11] - #000
+130   00000000  level2_expert PAL[12] - #000
+131   00000000  level2_expert PAL[13] - #000
+132   00000000  level2_expert PAL[14] - #000
+133   00000000  level2_expert PAL[15] - #000
+134   038748C8  level2_expert OBJ[0].W0 p1_ship          x=200 y=233 w=14
+135   4040000E  level2_expert OBJ[0].W1 p1_ship          h=14 vx=0 vy=0 color=1 class=0 owner=1
+136   0013C01D  level2_expert OBJ[0].W2 p1_ship          enabled=1 bmode=2 tmode=3 dir=0 hp=0 timer=60 mark=1 cool=0
+137   038749AA  level2_expert OBJ[1].W0 p2_ship          x=426 y=233 w=14
+138   8080000E  level2_expert OBJ[1].W1 p2_ship          h=14 vx=0 vy=0 color=2 class=0 owner=2
+139   0013C09D  level2_expert OBJ[1].W2 p2_ship          enabled=1 bmode=2 tmode=3 dir=4 hp=0 timer=60 mark=1 cool=0
+13A   01000000  level2_expert OBJ[2].W0 p1_shot[0,0]     x=0 y=0 w=4
+13B   45C01804  level2_expert OBJ[2].W1 p1_shot[0,0]     h=4 vx=6 vy=0 color=7 class=1 owner=1
+13C   0001C014  level2_expert OBJ[2].W2 p1_shot[0,0]     enabled=0 bmode=2 tmode=2 dir=0 hp=0 timer=28 mark=0 cool=0
+13D   01000000  level2_expert OBJ[3].W0 p1_shot[1,0]     x=0 y=0 w=4
+13E   45C01804  level2_expert OBJ[3].W1 p1_shot[1,0]     h=4 vx=6 vy=0 color=7 class=1 owner=1
+13F   0001C014  level2_expert OBJ[3].W2 p1_shot[1,0]     enabled=0 bmode=2 tmode=2 dir=0 hp=0 timer=28 mark=0 cool=0
+140   01000000  level2_expert OBJ[4].W0 p1_shot[2,0]     x=0 y=0 w=4
+141   45C01804  level2_expert OBJ[4].W1 p1_shot[2,0]     h=4 vx=6 vy=0 color=7 class=1 owner=1
+142   0001C014  level2_expert OBJ[4].W2 p1_shot[2,0]     enabled=0 bmode=2 tmode=2 dir=0 hp=0 timer=28 mark=0 cool=0
+143   01000000  level2_expert OBJ[5].W0 p2_shot[0,0]     x=0 y=0 w=4
+144   86001804  level2_expert OBJ[5].W1 p2_shot[0,0]     h=4 vx=6 vy=0 color=8 class=1 owner=2
+145   0001C014  level2_expert OBJ[5].W2 p2_shot[0,0]     enabled=0 bmode=2 tmode=2 dir=0 hp=0 timer=28 mark=0 cool=0
+146   01000000  level2_expert OBJ[6].W0 p2_shot[1,0]     x=0 y=0 w=4
+147   86001804  level2_expert OBJ[6].W1 p2_shot[1,0]     h=4 vx=6 vy=0 color=8 class=1 owner=2
+148   0001C014  level2_expert OBJ[6].W2 p2_shot[1,0]     enabled=0 bmode=2 tmode=2 dir=0 hp=0 timer=28 mark=0 cool=0
+149   01000000  level2_expert OBJ[7].W0 p2_shot[2,0]     x=0 y=0 w=4
+14A   86001804  level2_expert OBJ[7].W1 p2_shot[2,0]     h=4 vx=6 vy=0 color=8 class=1 owner=2
+14B   0001C014  level2_expert OBJ[7].W2 p2_shot[2,0]     enabled=0 bmode=2 tmode=2 dir=0 hp=0 timer=28 mark=0 cool=0
+14C   08014028  level2_expert OBJ[8].W0 big0             x=40 y=40 w=32
+14D   09031820  level2_expert OBJ[8].W1 big0             h=32 vx=6 vy=3 color=4 class=2 owner=0
+14E   00000005  level2_expert OBJ[8].W2 big0             enabled=1 bmode=2 tmode=0 dir=0 hp=0 timer=0 mark=0 cool=0
+14F   0801E230  level2_expert OBJ[9].W0 big1             x=560 y=60 w=32
+150   0906F420  level2_expert OBJ[9].W1 big1             h=32 vx=-3 vy=6 color=4 class=2 owner=0
+151   00000005  level2_expert OBJ[9].W2 big1             enabled=1 bmode=2 tmode=0 dir=0 hp=0 timer=0 mark=0 cool=0
+152   080C812C  level2_expert OBJ[10].W0 big2             x=300 y=400 w=32
+153   093A0C20  level2_expert OBJ[10].W1 big2             h=32 vx=3 vy=-6 color=4 class=2 owner=0
+154   00000005  level2_expert OBJ[10].W2 big2             enabled=1 bmode=2 tmode=0 dir=0 hp=0 timer=0 mark=0 cool=0
+155   04000000  level2_expert OBJ[11].W0 mid[0,0]         x=0 y=0 w=16
+156   0D400410  level2_expert OBJ[11].W1 mid[0,0]         h=16 vx=1 vy=0 color=5 class=3 owner=0
+157   00000004  level2_expert OBJ[11].W2 mid[0,0]         enabled=0 bmode=2 tmode=0 dir=0 hp=0 timer=0 mark=0 cool=0
+158   04000000  level2_expert OBJ[12].W0 mid[1,0]         x=0 y=0 w=16
+159   0D400410  level2_expert OBJ[12].W1 mid[1,0]         h=16 vx=1 vy=0 color=5 class=3 owner=0
+15A   00000004  level2_expert OBJ[12].W2 mid[1,0]         enabled=0 bmode=2 tmode=0 dir=0 hp=0 timer=0 mark=0 cool=0
+15B   04000000  level2_expert OBJ[13].W0 mid[2,0]         x=0 y=0 w=16
+15C   0D400410  level2_expert OBJ[13].W1 mid[2,0]         h=16 vx=1 vy=0 color=5 class=3 owner=0
+15D   00000004  level2_expert OBJ[13].W2 mid[2,0]         enabled=0 bmode=2 tmode=0 dir=0 hp=0 timer=0 mark=0 cool=0
+15E   04000000  level2_expert OBJ[14].W0 mid[3,0]         x=0 y=0 w=16
+15F   0D400410  level2_expert OBJ[14].W1 mid[3,0]         h=16 vx=1 vy=0 color=5 class=3 owner=0
+160   00000004  level2_expert OBJ[14].W2 mid[3,0]         enabled=0 bmode=2 tmode=0 dir=0 hp=0 timer=0 mark=0 cool=0
+161   04000000  level2_expert OBJ[15].W0 mid[4,0]         x=0 y=0 w=16
+162   0D400410  level2_expert OBJ[15].W1 mid[4,0]         h=16 vx=1 vy=0 color=5 class=3 owner=0
+163   00000004  level2_expert OBJ[15].W2 mid[4,0]         enabled=0 bmode=2 tmode=0 dir=0 hp=0 timer=0 mark=0 cool=0
+164   04000000  level2_expert OBJ[16].W0 mid[5,0]         x=0 y=0 w=16
+165   0D400410  level2_expert OBJ[16].W1 mid[5,0]         h=16 vx=1 vy=0 color=5 class=3 owner=0
+166   00000004  level2_expert OBJ[16].W2 mid[5,0]         enabled=0 bmode=2 tmode=0 dir=0 hp=0 timer=0 mark=0 cool=0
+167   02000000  level2_expert OBJ[17].W0 small[0,0]       x=0 y=0 w=8
+168   11800408  level2_expert OBJ[17].W1 small[0,0]       h=8 vx=1 vy=0 color=6 class=4 owner=0
+169   00000004  level2_expert OBJ[17].W2 small[0,0]       enabled=0 bmode=2 tmode=0 dir=0 hp=0 timer=0 mark=0 cool=0
+16A   02000000  level2_expert OBJ[18].W0 small[1,0]       x=0 y=0 w=8
+16B   11800408  level2_expert OBJ[18].W1 small[1,0]       h=8 vx=1 vy=0 color=6 class=4 owner=0
+16C   00000004  level2_expert OBJ[18].W2 small[1,0]       enabled=0 bmode=2 tmode=0 dir=0 hp=0 timer=0 mark=0 cool=0
+16D   02000000  level2_expert OBJ[19].W0 small[2,0]       x=0 y=0 w=8
+16E   11800408  level2_expert OBJ[19].W1 small[2,0]       h=8 vx=1 vy=0 color=6 class=4 owner=0
+16F   00000004  level2_expert OBJ[19].W2 small[2,0]       enabled=0 bmode=2 tmode=0 dir=0 hp=0 timer=0 mark=0 cool=0
+170   02000000  level2_expert OBJ[20].W0 small[3,0]       x=0 y=0 w=8
+171   11800408  level2_expert OBJ[20].W1 small[3,0]       h=8 vx=1 vy=0 color=6 class=4 owner=0
+172   00000004  level2_expert OBJ[20].W2 small[3,0]       enabled=0 bmode=2 tmode=0 dir=0 hp=0 timer=0 mark=0 cool=0
+173   02000000  level2_expert OBJ[21].W0 small[4,0]       x=0 y=0 w=8
+174   11800408  level2_expert OBJ[21].W1 small[4,0]       h=8 vx=1 vy=0 color=6 class=4 owner=0
+175   00000004  level2_expert OBJ[21].W2 small[4,0]       enabled=0 bmode=2 tmode=0 dir=0 hp=0 timer=0 mark=0 cool=0
+176   02000000  level2_expert OBJ[22].W0 small[5,0]       x=0 y=0 w=8
+177   11800408  level2_expert OBJ[22].W1 small[5,0]       h=8 vx=1 vy=0 color=6 class=4 owner=0
+178   00000004  level2_expert OBJ[22].W2 small[5,0]       enabled=0 bmode=2 tmode=0 dir=0 hp=0 timer=0 mark=0 cool=0
+179   02000000  level2_expert OBJ[23].W0 small[6,0]       x=0 y=0 w=8
+17A   11800408  level2_expert OBJ[23].W1 small[6,0]       h=8 vx=1 vy=0 color=6 class=4 owner=0
+17B   00000004  level2_expert OBJ[23].W2 small[6,0]       enabled=0 bmode=2 tmode=0 dir=0 hp=0 timer=0 mark=0 cool=0
+17C   02000000  level2_expert OBJ[24].W0 small[7,0]       x=0 y=0 w=8
+17D   11800408  level2_expert OBJ[24].W1 small[7,0]       h=8 vx=1 vy=0 color=6 class=4 owner=0
+17E   00000004  level2_expert OBJ[24].W2 small[7,0]       enabled=0 bmode=2 tmode=0 dir=0 hp=0 timer=0 mark=0 cool=0
+17F   02000000  level2_expert OBJ[25].W0 small[8,0]       x=0 y=0 w=8
+180   11800408  level2_expert OBJ[25].W1 small[8,0]       h=8 vx=1 vy=0 color=6 class=4 owner=0
+181   00000004  level2_expert OBJ[25].W2 small[8,0]       enabled=0 bmode=2 tmode=0 dir=0 hp=0 timer=0 mark=0 cool=0
+182   02000000  level2_expert OBJ[26].W0 small[9,0]       x=0 y=0 w=8
+183   11800408  level2_expert OBJ[26].W1 small[9,0]       h=8 vx=1 vy=0 color=6 class=4 owner=0
+184   00000004  level2_expert OBJ[26].W2 small[9,0]       enabled=0 bmode=2 tmode=0 dir=0 hp=0 timer=0 mark=0 cool=0
+185   02000000  level2_expert OBJ[27].W0 small[10,0]      x=0 y=0 w=8
+186   11800408  level2_expert OBJ[27].W1 small[10,0]      h=8 vx=1 vy=0 color=6 class=4 owner=0
+187   00000004  level2_expert OBJ[27].W2 small[10,0]      enabled=0 bmode=2 tmode=0 dir=0 hp=0 timer=0 mark=0 cool=0
+188   02000000  level2_expert OBJ[28].W0 small[11,0]      x=0 y=0 w=8
+189   11800408  level2_expert OBJ[28].W1 small[11,0]      h=8 vx=1 vy=0 color=6 class=4 owner=0
+18A   00000004  level2_expert OBJ[28].W2 small[11,0]      enabled=0 bmode=2 tmode=0 dir=0 hp=0 timer=0 mark=0 cool=0
+18B   10100037  level2_expert INP[0] P1_UP HELD -> class SHIP owner P1: MOVE UP speed 3 set_facing
+18C   11100036  level2_expert INP[1] P1_DOWN HELD -> class SHIP owner P1: MOVE DOWN speed 3 set_facing
+18D   12100035  level2_expert INP[2] P1_LEFT HELD -> class SHIP owner P1: MOVE LEFT speed 3 set_facing
+18E   13100034  level2_expert INP[3] P1_RIGHT HELD -> class SHIP owner P1: MOVE RIGHT speed 3 set_facing
+18F   24501001  level2_expert INP[4] P1_ACT PRESSED -> class SHIP owner P1: SPAWN SHOT cooldown 16
+190   15200037  level2_expert INP[5] P2_UP HELD -> class SHIP owner P2: MOVE UP speed 3 set_facing
+191   16200036  level2_expert INP[6] P2_DOWN HELD -> class SHIP owner P2: MOVE DOWN speed 3 set_facing
+192   17200035  level2_expert INP[7] P2_LEFT HELD -> class SHIP owner P2: MOVE LEFT speed 3 set_facing
+193   18200034  level2_expert INP[8] P2_RIGHT HELD -> class SHIP owner P2: MOVE RIGHT speed 3 set_facing
+194   29601001  level2_expert INP[9] P2_ACT PRESSED -> class SHIP owner P2: SPAWN SHOT cooldown 16
+195   01200000  level2_expert RULE[0].W0 COLLIDE self=SHOT other=ROCK_L owner_rel=ANY
+196   03221100  level2_expert RULE[0].W1 score[SELF_OWNER]+1 self:DESTROY other:SPLIT(ROCK_M)
+197   01300000  level2_expert RULE[1].W0 COLLIDE self=SHOT other=ROCK_M owner_rel=ANY
+198   04222100  level2_expert RULE[1].W1 score[SELF_OWNER]+2 self:DESTROY other:SPLIT(ROCK_S)
+199   01400000  level2_expert RULE[2].W0 COLLIDE self=SHOT other=ROCK_S owner_rel=ANY
+19A   00123100  level2_expert RULE[2].W1 score[SELF_OWNER]+3 self:DESTROY other:DESTROY
+19B   00120000  level2_expert RULE[3].W0 COLLIDE self=SHIP other=SHOT owner_rel=DIFFERENT
+19C   00105200  level2_expert RULE[3].W1 score[OTHER_OWNER]+5 other:DESTROY
+19D   00120000  level2_expert RULE[4].W0 COLLIDE self=SHIP other=SHOT owner_rel=DIFFERENT
+19E   0003F120  level2_expert RULE[4].W1 lives[SELF_OWNER]-1 self:RESPAWN
+19F   00200000  level2_expert RULE[5].W0 COLLIDE self=SHIP other=ROCK_L owner_rel=ANY
+1A0   0323F120  level2_expert RULE[5].W1 lives[SELF_OWNER]-1 self:RESPAWN other:SPLIT(ROCK_M)
+1A1   00300000  level2_expert RULE[6].W0 COLLIDE self=SHIP other=ROCK_M owner_rel=ANY
+1A2   0423F120  level2_expert RULE[6].W1 lives[SELF_OWNER]-1 self:RESPAWN other:SPLIT(ROCK_S)
+1A3   00400000  level2_expert RULE[7].W0 COLLIDE self=SHIP other=ROCK_S owner_rel=ANY
+1A4   0013F120  level2_expert RULE[7].W1 lives[SELF_OWNER]-1 self:RESPAWN other:DESTROY
+1A5   A51D0A08  level3_sudden H0  n_rule=8 n_inp=10 n_obj=29 magic=165
+1A6   021601BF  level3_sudden H1  obj_base=447 inp_base=534
+1A7   01AF0220  level3_sudden H2  rule_base=544 pal_base=431
+1A8   02800000  level3_sudden H3  xmin=0 xmax=640
+1A9   01E00000  level3_sudden H4  ymin=0 ymax=480
+1AA   00010000  level3_sudden H5  win_score=0 init_score=0 lose_at_zero=1 spin_step=0 spin_max=0
+1AB   80A85810  level3_sudden H6  hud_p1_x=16 hud_p2_x=534 hud_y=10 hud_en=1
+1AC   00010003  level3_sudden H7  collider_mask=3 controlled_mask=1
+1AD   001C0301  level3_sudden H8  init_lives=1 mark_color=3 wave_watch=28
+1AE   00000004  level3_sudden H9  wave_reload=4
+1AF   00000001  level3_sudden PAL[0] bg #001
+1B0   00000F64  level3_sudden PAL[1] p1 #F64
+1B1   000004CF  level3_sudden PAL[2] p2 #4CF
+1B2   00000FFF  level3_sudden PAL[3] white #FFF
+1B3   00000A97  level3_sudden PAL[4] rock_l #A97
+1B4   00000986  level3_sudden PAL[5] rock_m #986
+1B5   00000875  level3_sudden PAL[6] rock_s #875
+1B6   00000FDA  level3_sudden PAL[7] shot1 #FDA
+1B7   00000AEF  level3_sudden PAL[8] shot2 #AEF
+1B8   00000000  level3_sudden PAL[9] - #000
+1B9   00000000  level3_sudden PAL[10] - #000
+1BA   00000000  level3_sudden PAL[11] - #000
+1BB   00000000  level3_sudden PAL[12] - #000
+1BC   00000000  level3_sudden PAL[13] - #000
+1BD   00000000  level3_sudden PAL[14] - #000
+1BE   00000000  level3_sudden PAL[15] - #000
+1BF   038748C8  level3_sudden OBJ[0].W0 p1_ship          x=200 y=233 w=14
+1C0   4040000E  level3_sudden OBJ[0].W1 p1_ship          h=14 vx=0 vy=0 color=1 class=0 owner=1
+1C1   0013C01D  level3_sudden OBJ[0].W2 p1_ship          enabled=1 bmode=2 tmode=3 dir=0 hp=0 timer=60 mark=1 cool=0
+1C2   038749AA  level3_sudden OBJ[1].W0 p2_ship          x=426 y=233 w=14
+1C3   8080000E  level3_sudden OBJ[1].W1 p2_ship          h=14 vx=0 vy=0 color=2 class=0 owner=2
+1C4   0013C09D  level3_sudden OBJ[1].W2 p2_ship          enabled=1 bmode=2 tmode=3 dir=4 hp=0 timer=60 mark=1 cool=0
+1C5   01000000  level3_sudden OBJ[2].W0 p1_shot[0,0]     x=0 y=0 w=4
+1C6   45C01804  level3_sudden OBJ[2].W1 p1_shot[0,0]     h=4 vx=6 vy=0 color=7 class=1 owner=1
+1C7   00023014  level3_sudden OBJ[2].W2 p1_shot[0,0]     enabled=0 bmode=2 tmode=2 dir=0 hp=0 timer=35 mark=0 cool=0
+1C8   01000000  level3_sudden OBJ[3].W0 p1_shot[1,0]     x=0 y=0 w=4
+1C9   45C01804  level3_sudden OBJ[3].W1 p1_shot[1,0]     h=4 vx=6 vy=0 color=7 class=1 owner=1
+1CA   00023014  level3_sudden OBJ[3].W2 p1_shot[1,0]     enabled=0 bmode=2 tmode=2 dir=0 hp=0 timer=35 mark=0 cool=0
+1CB   01000000  level3_sudden OBJ[4].W0 p1_shot[2,0]     x=0 y=0 w=4
+1CC   45C01804  level3_sudden OBJ[4].W1 p1_shot[2,0]     h=4 vx=6 vy=0 color=7 class=1 owner=1
+1CD   00023014  level3_sudden OBJ[4].W2 p1_shot[2,0]     enabled=0 bmode=2 tmode=2 dir=0 hp=0 timer=35 mark=0 cool=0
+1CE   01000000  level3_sudden OBJ[5].W0 p2_shot[0,0]     x=0 y=0 w=4
+1CF   86001804  level3_sudden OBJ[5].W1 p2_shot[0,0]     h=4 vx=6 vy=0 color=8 class=1 owner=2
+1D0   00023014  level3_sudden OBJ[5].W2 p2_shot[0,0]     enabled=0 bmode=2 tmode=2 dir=0 hp=0 timer=35 mark=0 cool=0
+1D1   01000000  level3_sudden OBJ[6].W0 p2_shot[1,0]     x=0 y=0 w=4
+1D2   86001804  level3_sudden OBJ[6].W1 p2_shot[1,0]     h=4 vx=6 vy=0 color=8 class=1 owner=2
+1D3   00023014  level3_sudden OBJ[6].W2 p2_shot[1,0]     enabled=0 bmode=2 tmode=2 dir=0 hp=0 timer=35 mark=0 cool=0
+1D4   01000000  level3_sudden OBJ[7].W0 p2_shot[2,0]     x=0 y=0 w=4
+1D5   86001804  level3_sudden OBJ[7].W1 p2_shot[2,0]     h=4 vx=6 vy=0 color=8 class=1 owner=2
+1D6   00023014  level3_sudden OBJ[7].W2 p2_shot[2,0]     enabled=0 bmode=2 tmode=2 dir=0 hp=0 timer=35 mark=0 cool=0
+1D7   08014028  level3_sudden OBJ[8].W0 big0             x=40 y=40 w=32
+1D8   09031820  level3_sudden OBJ[8].W1 big0             h=32 vx=6 vy=3 color=4 class=2 owner=0
+1D9   00000005  level3_sudden OBJ[8].W2 big0             enabled=1 bmode=2 tmode=0 dir=0 hp=0 timer=0 mark=0 cool=0
+1DA   0801E230  level3_sudden OBJ[9].W0 big1             x=560 y=60 w=32
+1DB   0906F420  level3_sudden OBJ[9].W1 big1             h=32 vx=-3 vy=6 color=4 class=2 owner=0
+1DC   00000005  level3_sudden OBJ[9].W2 big1             enabled=1 bmode=2 tmode=0 dir=0 hp=0 timer=0 mark=0 cool=0
+1DD   080C812C  level3_sudden OBJ[10].W0 big2             x=300 y=400 w=32
+1DE   093A0C20  level3_sudden OBJ[10].W1 big2             h=32 vx=3 vy=-6 color=4 class=2 owner=0
+1DF   00000005  level3_sudden OBJ[10].W2 big2             enabled=1 bmode=2 tmode=0 dir=0 hp=0 timer=0 mark=0 cool=0
+1E0   04000000  level3_sudden OBJ[11].W0 mid[0,0]         x=0 y=0 w=16
+1E1   0D400410  level3_sudden OBJ[11].W1 mid[0,0]         h=16 vx=1 vy=0 color=5 class=3 owner=0
+1E2   00000004  level3_sudden OBJ[11].W2 mid[0,0]         enabled=0 bmode=2 tmode=0 dir=0 hp=0 timer=0 mark=0 cool=0
+1E3   04000000  level3_sudden OBJ[12].W0 mid[1,0]         x=0 y=0 w=16
+1E4   0D400410  level3_sudden OBJ[12].W1 mid[1,0]         h=16 vx=1 vy=0 color=5 class=3 owner=0
+1E5   00000004  level3_sudden OBJ[12].W2 mid[1,0]         enabled=0 bmode=2 tmode=0 dir=0 hp=0 timer=0 mark=0 cool=0
+1E6   04000000  level3_sudden OBJ[13].W0 mid[2,0]         x=0 y=0 w=16
+1E7   0D400410  level3_sudden OBJ[13].W1 mid[2,0]         h=16 vx=1 vy=0 color=5 class=3 owner=0
+1E8   00000004  level3_sudden OBJ[13].W2 mid[2,0]         enabled=0 bmode=2 tmode=0 dir=0 hp=0 timer=0 mark=0 cool=0
+1E9   04000000  level3_sudden OBJ[14].W0 mid[3,0]         x=0 y=0 w=16
+1EA   0D400410  level3_sudden OBJ[14].W1 mid[3,0]         h=16 vx=1 vy=0 color=5 class=3 owner=0
+1EB   00000004  level3_sudden OBJ[14].W2 mid[3,0]         enabled=0 bmode=2 tmode=0 dir=0 hp=0 timer=0 mark=0 cool=0
+1EC   04000000  level3_sudden OBJ[15].W0 mid[4,0]         x=0 y=0 w=16
+1ED   0D400410  level3_sudden OBJ[15].W1 mid[4,0]         h=16 vx=1 vy=0 color=5 class=3 owner=0
+1EE   00000004  level3_sudden OBJ[15].W2 mid[4,0]         enabled=0 bmode=2 tmode=0 dir=0 hp=0 timer=0 mark=0 cool=0
+1EF   04000000  level3_sudden OBJ[16].W0 mid[5,0]         x=0 y=0 w=16
+1F0   0D400410  level3_sudden OBJ[16].W1 mid[5,0]         h=16 vx=1 vy=0 color=5 class=3 owner=0
+1F1   00000004  level3_sudden OBJ[16].W2 mid[5,0]         enabled=0 bmode=2 tmode=0 dir=0 hp=0 timer=0 mark=0 cool=0
+1F2   02000000  level3_sudden OBJ[17].W0 small[0,0]       x=0 y=0 w=8
+1F3   11800408  level3_sudden OBJ[17].W1 small[0,0]       h=8 vx=1 vy=0 color=6 class=4 owner=0
+1F4   00000004  level3_sudden OBJ[17].W2 small[0,0]       enabled=0 bmode=2 tmode=0 dir=0 hp=0 timer=0 mark=0 cool=0
+1F5   02000000  level3_sudden OBJ[18].W0 small[1,0]       x=0 y=0 w=8
+1F6   11800408  level3_sudden OBJ[18].W1 small[1,0]       h=8 vx=1 vy=0 color=6 class=4 owner=0
+1F7   00000004  level3_sudden OBJ[18].W2 small[1,0]       enabled=0 bmode=2 tmode=0 dir=0 hp=0 timer=0 mark=0 cool=0
+1F8   02000000  level3_sudden OBJ[19].W0 small[2,0]       x=0 y=0 w=8
+1F9   11800408  level3_sudden OBJ[19].W1 small[2,0]       h=8 vx=1 vy=0 color=6 class=4 owner=0
+1FA   00000004  level3_sudden OBJ[19].W2 small[2,0]       enabled=0 bmode=2 tmode=0 dir=0 hp=0 timer=0 mark=0 cool=0
+1FB   02000000  level3_sudden OBJ[20].W0 small[3,0]       x=0 y=0 w=8
+1FC   11800408  level3_sudden OBJ[20].W1 small[3,0]       h=8 vx=1 vy=0 color=6 class=4 owner=0
+1FD   00000004  level3_sudden OBJ[20].W2 small[3,0]       enabled=0 bmode=2 tmode=0 dir=0 hp=0 timer=0 mark=0 cool=0
+1FE   02000000  level3_sudden OBJ[21].W0 small[4,0]       x=0 y=0 w=8
+1FF   11800408  level3_sudden OBJ[21].W1 small[4,0]       h=8 vx=1 vy=0 color=6 class=4 owner=0
+200   00000004  level3_sudden OBJ[21].W2 small[4,0]       enabled=0 bmode=2 tmode=0 dir=0 hp=0 timer=0 mark=0 cool=0
+201   02000000  level3_sudden OBJ[22].W0 small[5,0]       x=0 y=0 w=8
+202   11800408  level3_sudden OBJ[22].W1 small[5,0]       h=8 vx=1 vy=0 color=6 class=4 owner=0
+203   00000004  level3_sudden OBJ[22].W2 small[5,0]       enabled=0 bmode=2 tmode=0 dir=0 hp=0 timer=0 mark=0 cool=0
+204   02000000  level3_sudden OBJ[23].W0 small[6,0]       x=0 y=0 w=8
+205   11800408  level3_sudden OBJ[23].W1 small[6,0]       h=8 vx=1 vy=0 color=6 class=4 owner=0
+206   00000004  level3_sudden OBJ[23].W2 small[6,0]       enabled=0 bmode=2 tmode=0 dir=0 hp=0 timer=0 mark=0 cool=0
+207   02000000  level3_sudden OBJ[24].W0 small[7,0]       x=0 y=0 w=8
+208   11800408  level3_sudden OBJ[24].W1 small[7,0]       h=8 vx=1 vy=0 color=6 class=4 owner=0
+209   00000004  level3_sudden OBJ[24].W2 small[7,0]       enabled=0 bmode=2 tmode=0 dir=0 hp=0 timer=0 mark=0 cool=0
+20A   02000000  level3_sudden OBJ[25].W0 small[8,0]       x=0 y=0 w=8
+20B   11800408  level3_sudden OBJ[25].W1 small[8,0]       h=8 vx=1 vy=0 color=6 class=4 owner=0
+20C   00000004  level3_sudden OBJ[25].W2 small[8,0]       enabled=0 bmode=2 tmode=0 dir=0 hp=0 timer=0 mark=0 cool=0
+20D   02000000  level3_sudden OBJ[26].W0 small[9,0]       x=0 y=0 w=8
+20E   11800408  level3_sudden OBJ[26].W1 small[9,0]       h=8 vx=1 vy=0 color=6 class=4 owner=0
+20F   00000004  level3_sudden OBJ[26].W2 small[9,0]       enabled=0 bmode=2 tmode=0 dir=0 hp=0 timer=0 mark=0 cool=0
+210   02000000  level3_sudden OBJ[27].W0 small[10,0]      x=0 y=0 w=8
+211   11800408  level3_sudden OBJ[27].W1 small[10,0]      h=8 vx=1 vy=0 color=6 class=4 owner=0
+212   00000004  level3_sudden OBJ[27].W2 small[10,0]      enabled=0 bmode=2 tmode=0 dir=0 hp=0 timer=0 mark=0 cool=0
+213   02000000  level3_sudden OBJ[28].W0 small[11,0]      x=0 y=0 w=8
+214   11800408  level3_sudden OBJ[28].W1 small[11,0]      h=8 vx=1 vy=0 color=6 class=4 owner=0
+215   00000004  level3_sudden OBJ[28].W2 small[11,0]      enabled=0 bmode=2 tmode=0 dir=0 hp=0 timer=0 mark=0 cool=0
+216   10100047  level3_sudden INP[0] P1_UP HELD -> class SHIP owner P1: MOVE UP speed 4 set_facing
+217   11100046  level3_sudden INP[1] P1_DOWN HELD -> class SHIP owner P1: MOVE DOWN speed 4 set_facing
+218   12100045  level3_sudden INP[2] P1_LEFT HELD -> class SHIP owner P1: MOVE LEFT speed 4 set_facing
+219   13100044  level3_sudden INP[3] P1_RIGHT HELD -> class SHIP owner P1: MOVE RIGHT speed 4 set_facing
+21A   24500C01  level3_sudden INP[4] P1_ACT PRESSED -> class SHIP owner P1: SPAWN SHOT cooldown 12
+21B   15200047  level3_sudden INP[5] P2_UP HELD -> class SHIP owner P2: MOVE UP speed 4 set_facing
+21C   16200046  level3_sudden INP[6] P2_DOWN HELD -> class SHIP owner P2: MOVE DOWN speed 4 set_facing
+21D   17200045  level3_sudden INP[7] P2_LEFT HELD -> class SHIP owner P2: MOVE LEFT speed 4 set_facing
+21E   18200044  level3_sudden INP[8] P2_RIGHT HELD -> class SHIP owner P2: MOVE RIGHT speed 4 set_facing
+21F   29600C01  level3_sudden INP[9] P2_ACT PRESSED -> class SHIP owner P2: SPAWN SHOT cooldown 12
+220   01200000  level3_sudden RULE[0].W0 COLLIDE self=SHOT other=ROCK_L owner_rel=ANY
+221   03221100  level3_sudden RULE[0].W1 score[SELF_OWNER]+1 self:DESTROY other:SPLIT(ROCK_M)
+222   01300000  level3_sudden RULE[1].W0 COLLIDE self=SHOT other=ROCK_M owner_rel=ANY
+223   04222100  level3_sudden RULE[1].W1 score[SELF_OWNER]+2 self:DESTROY other:SPLIT(ROCK_S)
+224   01400000  level3_sudden RULE[2].W0 COLLIDE self=SHOT other=ROCK_S owner_rel=ANY
+225   00123100  level3_sudden RULE[2].W1 score[SELF_OWNER]+3 self:DESTROY other:DESTROY
+226   00120000  level3_sudden RULE[3].W0 COLLIDE self=SHIP other=SHOT owner_rel=DIFFERENT
+227   00105200  level3_sudden RULE[3].W1 score[OTHER_OWNER]+5 other:DESTROY
+228   00120000  level3_sudden RULE[4].W0 COLLIDE self=SHIP other=SHOT owner_rel=DIFFERENT
+229   0003F120  level3_sudden RULE[4].W1 lives[SELF_OWNER]-1 self:RESPAWN
+22A   00200000  level3_sudden RULE[5].W0 COLLIDE self=SHIP other=ROCK_L owner_rel=ANY
+22B   0323F120  level3_sudden RULE[5].W1 lives[SELF_OWNER]-1 self:RESPAWN other:SPLIT(ROCK_M)
+22C   00300000  level3_sudden RULE[6].W0 COLLIDE self=SHIP other=ROCK_M owner_rel=ANY
+22D   0423F120  level3_sudden RULE[6].W1 lives[SELF_OWNER]-1 self:RESPAWN other:SPLIT(ROCK_S)
+22E   00400000  level3_sudden RULE[7].W0 COLLIDE self=SHIP other=ROCK_S owner_rel=ANY
+22F   0013F120  level3_sudden RULE[7].W1 lives[SELF_OWNER]-1 self:RESPAWN other:DESTROY
+230.. 00000000  unused (1488 words)

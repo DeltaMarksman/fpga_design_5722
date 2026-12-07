@@ -1,0 +1,145 @@
+addr  word      meaning
+000   80020004  DIR[0] -> asteroids header @0x004
+001   00000000  DIR[1] empty slot
+002   00000000  DIR[2] empty slot
+003   00000000  DIR[3] empty slot
+004   A51D0A08  asteroids H0  n_rule=8 n_inp=10 n_obj=29 magic=165
+005   0075001E  asteroids H1  obj_base=30 inp_base=117
+006   000E007F  asteroids H2  rule_base=127 pal_base=14
+007   02800000  asteroids H3  xmin=0 xmax=640
+008   01E00000  asteroids H4  ymin=0 ymax=480
+009   0001003C  asteroids H5  win_score=60 init_score=0 lose_at_zero=1 spin_step=0 spin_max=0
+00A   80A85810  asteroids H6  hud_p1_x=16 hud_p2_x=534 hud_y=10 hud_en=1
+00B   00010003  asteroids H7  collider_mask=3 controlled_mask=1
+00C   001C0303  asteroids H8  init_lives=3 mark_color=3 wave_watch=28
+00D   00000004  asteroids H9  wave_reload=4
+00E   00000001  asteroids PAL[0] bg #001
+00F   00000F64  asteroids PAL[1] p1 #F64
+010   000004CF  asteroids PAL[2] p2 #4CF
+011   00000FFF  asteroids PAL[3] white #FFF
+012   00000A97  asteroids PAL[4] rock_l #A97
+013   00000986  asteroids PAL[5] rock_m #986
+014   00000875  asteroids PAL[6] rock_s #875
+015   00000FDA  asteroids PAL[7] shot1 #FDA
+016   00000AEF  asteroids PAL[8] shot2 #AEF
+017   00000000  asteroids PAL[9] - #000
+018   00000000  asteroids PAL[10] - #000
+019   00000000  asteroids PAL[11] - #000
+01A   00000000  asteroids PAL[12] - #000
+01B   00000000  asteroids PAL[13] - #000
+01C   00000000  asteroids PAL[14] - #000
+01D   00000000  asteroids PAL[15] - #000
+01E   038748C8  asteroids OBJ[0].W0 p1_ship          x=200 y=233 w=14
+01F   4040000E  asteroids OBJ[0].W1 p1_ship          h=14 vx=0 vy=0 color=1 class=0 owner=1
+020   0013C01D  asteroids OBJ[0].W2 p1_ship          enabled=1 bmode=2 tmode=3 dir=0 hp=0 timer=60 mark=1 cool=0
+021   038749AA  asteroids OBJ[1].W0 p2_ship          x=426 y=233 w=14
+022   8080000E  asteroids OBJ[1].W1 p2_ship          h=14 vx=0 vy=0 color=2 class=0 owner=2
+023   0013C09D  asteroids OBJ[1].W2 p2_ship          enabled=1 bmode=2 tmode=3 dir=4 hp=0 timer=60 mark=1 cool=0
+024   01000000  asteroids OBJ[2].W0 p1_shot[0,0]     x=0 y=0 w=4
+025   45C01804  asteroids OBJ[2].W1 p1_shot[0,0]     h=4 vx=6 vy=0 color=7 class=1 owner=1
+026   0002D014  asteroids OBJ[2].W2 p1_shot[0,0]     enabled=0 bmode=2 tmode=2 dir=0 hp=0 timer=45 mark=0 cool=0
+027   01000000  asteroids OBJ[3].W0 p1_shot[1,0]     x=0 y=0 w=4
+028   45C01804  asteroids OBJ[3].W1 p1_shot[1,0]     h=4 vx=6 vy=0 color=7 class=1 owner=1
+029   0002D014  asteroids OBJ[3].W2 p1_shot[1,0]     enabled=0 bmode=2 tmode=2 dir=0 hp=0 timer=45 mark=0 cool=0
+02A   01000000  asteroids OBJ[4].W0 p1_shot[2,0]     x=0 y=0 w=4
+02B   45C01804  asteroids OBJ[4].W1 p1_shot[2,0]     h=4 vx=6 vy=0 color=7 class=1 owner=1
+02C   0002D014  asteroids OBJ[4].W2 p1_shot[2,0]     enabled=0 bmode=2 tmode=2 dir=0 hp=0 timer=45 mark=0 cool=0
+02D   01000000  asteroids OBJ[5].W0 p2_shot[0,0]     x=0 y=0 w=4
+02E   86001804  asteroids OBJ[5].W1 p2_shot[0,0]     h=4 vx=6 vy=0 color=8 class=1 owner=2
+02F   0002D014  asteroids OBJ[5].W2 p2_shot[0,0]     enabled=0 bmode=2 tmode=2 dir=0 hp=0 timer=45 mark=0 cool=0
+030   01000000  asteroids OBJ[6].W0 p2_shot[1,0]     x=0 y=0 w=4
+031   86001804  asteroids OBJ[6].W1 p2_shot[1,0]     h=4 vx=6 vy=0 color=8 class=1 owner=2
+032   0002D014  asteroids OBJ[6].W2 p2_shot[1,0]     enabled=0 bmode=2 tmode=2 dir=0 hp=0 timer=45 mark=0 cool=0
+033   01000000  asteroids OBJ[7].W0 p2_shot[2,0]     x=0 y=0 w=4
+034   86001804  asteroids OBJ[7].W1 p2_shot[2,0]     h=4 vx=6 vy=0 color=8 class=1 owner=2
+035   0002D014  asteroids OBJ[7].W2 p2_shot[2,0]     enabled=0 bmode=2 tmode=2 dir=0 hp=0 timer=45 mark=0 cool=0
+036   08014028  asteroids OBJ[8].W0 big0             x=40 y=40 w=32
+037   09010820  asteroids OBJ[8].W1 big0             h=32 vx=2 vy=1 color=4 class=2 owner=0
+038   00000005  asteroids OBJ[8].W2 big0             enabled=1 bmode=2 tmode=0 dir=0 hp=0 timer=0 mark=0 cool=0
+039   0801E230  asteroids OBJ[9].W0 big1             x=560 y=60 w=32
+03A   0902FC20  asteroids OBJ[9].W1 big1             h=32 vx=-1 vy=2 color=4 class=2 owner=0
+03B   00000005  asteroids OBJ[9].W2 big1             enabled=1 bmode=2 tmode=0 dir=0 hp=0 timer=0 mark=0 cool=0
+03C   080C812C  asteroids OBJ[10].W0 big2             x=300 y=400 w=32
+03D   093E0420  asteroids OBJ[10].W1 big2             h=32 vx=1 vy=-2 color=4 class=2 owner=0
+03E   00000005  asteroids OBJ[10].W2 big2             enabled=1 bmode=2 tmode=0 dir=0 hp=0 timer=0 mark=0 cool=0
+03F   04000000  asteroids OBJ[11].W0 mid[0,0]         x=0 y=0 w=16
+040   0D400410  asteroids OBJ[11].W1 mid[0,0]         h=16 vx=1 vy=0 color=5 class=3 owner=0
+041   00000004  asteroids OBJ[11].W2 mid[0,0]         enabled=0 bmode=2 tmode=0 dir=0 hp=0 timer=0 mark=0 cool=0
+042   04000000  asteroids OBJ[12].W0 mid[1,0]         x=0 y=0 w=16
+043   0D400410  asteroids OBJ[12].W1 mid[1,0]         h=16 vx=1 vy=0 color=5 class=3 owner=0
+044   00000004  asteroids OBJ[12].W2 mid[1,0]         enabled=0 bmode=2 tmode=0 dir=0 hp=0 timer=0 mark=0 cool=0
+045   04000000  asteroids OBJ[13].W0 mid[2,0]         x=0 y=0 w=16
+046   0D400410  asteroids OBJ[13].W1 mid[2,0]         h=16 vx=1 vy=0 color=5 class=3 owner=0
+047   00000004  asteroids OBJ[13].W2 mid[2,0]         enabled=0 bmode=2 tmode=0 dir=0 hp=0 timer=0 mark=0 cool=0
+048   04000000  asteroids OBJ[14].W0 mid[3,0]         x=0 y=0 w=16
+049   0D400410  asteroids OBJ[14].W1 mid[3,0]         h=16 vx=1 vy=0 color=5 class=3 owner=0
+04A   00000004  asteroids OBJ[14].W2 mid[3,0]         enabled=0 bmode=2 tmode=0 dir=0 hp=0 timer=0 mark=0 cool=0
+04B   04000000  asteroids OBJ[15].W0 mid[4,0]         x=0 y=0 w=16
+04C   0D400410  asteroids OBJ[15].W1 mid[4,0]         h=16 vx=1 vy=0 color=5 class=3 owner=0
+04D   00000004  asteroids OBJ[15].W2 mid[4,0]         enabled=0 bmode=2 tmode=0 dir=0 hp=0 timer=0 mark=0 cool=0
+04E   04000000  asteroids OBJ[16].W0 mid[5,0]         x=0 y=0 w=16
+04F   0D400410  asteroids OBJ[16].W1 mid[5,0]         h=16 vx=1 vy=0 color=5 class=3 owner=0
+050   00000004  asteroids OBJ[16].W2 mid[5,0]         enabled=0 bmode=2 tmode=0 dir=0 hp=0 timer=0 mark=0 cool=0
+051   02000000  asteroids OBJ[17].W0 small[0,0]       x=0 y=0 w=8
+052   11800408  asteroids OBJ[17].W1 small[0,0]       h=8 vx=1 vy=0 color=6 class=4 owner=0
+053   00000004  asteroids OBJ[17].W2 small[0,0]       enabled=0 bmode=2 tmode=0 dir=0 hp=0 timer=0 mark=0 cool=0
+054   02000000  asteroids OBJ[18].W0 small[1,0]       x=0 y=0 w=8
+055   11800408  asteroids OBJ[18].W1 small[1,0]       h=8 vx=1 vy=0 color=6 class=4 owner=0
+056   00000004  asteroids OBJ[18].W2 small[1,0]       enabled=0 bmode=2 tmode=0 dir=0 hp=0 timer=0 mark=0 cool=0
+057   02000000  asteroids OBJ[19].W0 small[2,0]       x=0 y=0 w=8
+058   11800408  asteroids OBJ[19].W1 small[2,0]       h=8 vx=1 vy=0 color=6 class=4 owner=0
+059   00000004  asteroids OBJ[19].W2 small[2,0]       enabled=0 bmode=2 tmode=0 dir=0 hp=0 timer=0 mark=0 cool=0
+05A   02000000  asteroids OBJ[20].W0 small[3,0]       x=0 y=0 w=8
+05B   11800408  asteroids OBJ[20].W1 small[3,0]       h=8 vx=1 vy=0 color=6 class=4 owner=0
+05C   00000004  asteroids OBJ[20].W2 small[3,0]       enabled=0 bmode=2 tmode=0 dir=0 hp=0 timer=0 mark=0 cool=0
+05D   02000000  asteroids OBJ[21].W0 small[4,0]       x=0 y=0 w=8
+05E   11800408  asteroids OBJ[21].W1 small[4,0]       h=8 vx=1 vy=0 color=6 class=4 owner=0
+05F   00000004  asteroids OBJ[21].W2 small[4,0]       enabled=0 bmode=2 tmode=0 dir=0 hp=0 timer=0 mark=0 cool=0
+060   02000000  asteroids OBJ[22].W0 small[5,0]       x=0 y=0 w=8
+061   11800408  asteroids OBJ[22].W1 small[5,0]       h=8 vx=1 vy=0 color=6 class=4 owner=0
+062   00000004  asteroids OBJ[22].W2 small[5,0]       enabled=0 bmode=2 tmode=0 dir=0 hp=0 timer=0 mark=0 cool=0
+063   02000000  asteroids OBJ[23].W0 small[6,0]       x=0 y=0 w=8
+064   11800408  asteroids OBJ[23].W1 small[6,0]       h=8 vx=1 vy=0 color=6 class=4 owner=0
+065   00000004  asteroids OBJ[23].W2 small[6,0]       enabled=0 bmode=2 tmode=0 dir=0 hp=0 timer=0 mark=0 cool=0
+066   02000000  asteroids OBJ[24].W0 small[7,0]       x=0 y=0 w=8
+067   11800408  asteroids OBJ[24].W1 small[7,0]       h=8 vx=1 vy=0 color=6 class=4 owner=0
+068   00000004  asteroids OBJ[24].W2 small[7,0]       enabled=0 bmode=2 tmode=0 dir=0 hp=0 timer=0 mark=0 cool=0
+069   02000000  asteroids OBJ[25].W0 small[8,0]       x=0 y=0 w=8
+06A   11800408  asteroids OBJ[25].W1 small[8,0]       h=8 vx=1 vy=0 color=6 class=4 owner=0
+06B   00000004  asteroids OBJ[25].W2 small[8,0]       enabled=0 bmode=2 tmode=0 dir=0 hp=0 timer=0 mark=0 cool=0
+06C   02000000  asteroids OBJ[26].W0 small[9,0]       x=0 y=0 w=8
+06D   11800408  asteroids OBJ[26].W1 small[9,0]       h=8 vx=1 vy=0 color=6 class=4 owner=0
+06E   00000004  asteroids OBJ[26].W2 small[9,0]       enabled=0 bmode=2 tmode=0 dir=0 hp=0 timer=0 mark=0 cool=0
+06F   02000000  asteroids OBJ[27].W0 small[10,0]      x=0 y=0 w=8
+070   11800408  asteroids OBJ[27].W1 small[10,0]      h=8 vx=1 vy=0 color=6 class=4 owner=0
+071   00000004  asteroids OBJ[27].W2 small[10,0]      enabled=0 bmode=2 tmode=0 dir=0 hp=0 timer=0 mark=0 cool=0
+072   02000000  asteroids OBJ[28].W0 small[11,0]      x=0 y=0 w=8
+073   11800408  asteroids OBJ[28].W1 small[11,0]      h=8 vx=1 vy=0 color=6 class=4 owner=0
+074   00000004  asteroids OBJ[28].W2 small[11,0]      enabled=0 bmode=2 tmode=0 dir=0 hp=0 timer=0 mark=0 cool=0
+075   10100037  asteroids INP[0] P1_UP HELD -> class SHIP owner P1: MOVE UP speed 3 set_facing
+076   11100036  asteroids INP[1] P1_DOWN HELD -> class SHIP owner P1: MOVE DOWN speed 3 set_facing
+077   12100035  asteroids INP[2] P1_LEFT HELD -> class SHIP owner P1: MOVE LEFT speed 3 set_facing
+078   13100034  asteroids INP[3] P1_RIGHT HELD -> class SHIP owner P1: MOVE RIGHT speed 3 set_facing
+079   24500801  asteroids INP[4] P1_ACT PRESSED -> class SHIP owner P1: SPAWN SHOT cooldown 8
+07A   15200037  asteroids INP[5] P2_UP HELD -> class SHIP owner P2: MOVE UP speed 3 set_facing
+07B   16200036  asteroids INP[6] P2_DOWN HELD -> class SHIP owner P2: MOVE DOWN speed 3 set_facing
+07C   17200035  asteroids INP[7] P2_LEFT HELD -> class SHIP owner P2: MOVE LEFT speed 3 set_facing
+07D   18200034  asteroids INP[8] P2_RIGHT HELD -> class SHIP owner P2: MOVE RIGHT speed 3 set_facing
+07E   29600801  asteroids INP[9] P2_ACT PRESSED -> class SHIP owner P2: SPAWN SHOT cooldown 8
+07F   01200000  asteroids RULE[0].W0 COLLIDE self=SHOT other=ROCK_L owner_rel=ANY
+080   03221100  asteroids RULE[0].W1 score[SELF_OWNER]+1 self:DESTROY other:SPLIT(ROCK_M)
+081   01300000  asteroids RULE[1].W0 COLLIDE self=SHOT other=ROCK_M owner_rel=ANY
+082   04222100  asteroids RULE[1].W1 score[SELF_OWNER]+2 self:DESTROY other:SPLIT(ROCK_S)
+083   01400000  asteroids RULE[2].W0 COLLIDE self=SHOT other=ROCK_S owner_rel=ANY
+084   00124100  asteroids RULE[2].W1 score[SELF_OWNER]+4 self:DESTROY other:DESTROY
+085   00120000  asteroids RULE[3].W0 COLLIDE self=SHIP other=SHOT owner_rel=DIFFERENT
+086   00105200  asteroids RULE[3].W1 score[OTHER_OWNER]+5 other:DESTROY
+087   00120000  asteroids RULE[4].W0 COLLIDE self=SHIP other=SHOT owner_rel=DIFFERENT
+088   0003F120  asteroids RULE[4].W1 lives[SELF_OWNER]-1 self:RESPAWN
+089   00200000  asteroids RULE[5].W0 COLLIDE self=SHIP other=ROCK_L owner_rel=ANY
+08A   0323F120  asteroids RULE[5].W1 lives[SELF_OWNER]-1 self:RESPAWN other:SPLIT(ROCK_M)
+08B   00300000  asteroids RULE[6].W0 COLLIDE self=SHIP other=ROCK_M owner_rel=ANY
+08C   0423F120  asteroids RULE[6].W1 lives[SELF_OWNER]-1 self:RESPAWN other:SPLIT(ROCK_S)
+08D   00400000  asteroids RULE[7].W0 COLLIDE self=SHIP other=ROCK_S owner_rel=ANY
+08E   0013F120  asteroids RULE[7].W1 lives[SELF_OWNER]-1 self:RESPAWN other:DESTROY
+08F.. 00000000  unused (1905 words)
